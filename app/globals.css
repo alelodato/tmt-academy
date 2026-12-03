@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-heading: var(--font-saira), "Arial Narrow", sans-serif;
+  --font-body: var(--font-barlow), Arial, sans-serif;
+}
+
+@theme {
+  --color-black: #0c0c0c;
+  --color-graphite: #141716;
+  --color-sage: #62887d;
+  --color-sage-light: #8ba8a0;
+  --color-olive: #2f4a28;
+  --color-lichen: #a3bc97;
+  --color-amber: #c49a5e;
+  --color-bone: #f2f1ec;
+  --color-stone: #9aa5a1;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-black);
+    color: var(--color-bone);
+    font-family: var(--font-body);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+    text-transform: uppercase;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-lichen);
+    outline-offset: 3px;
+  }
+
+  [id] {
+    scroll-margin-top: 6rem;
+  }
+}
+
+/* Angoli smussati presi dallo scudo del logo */
+.cut-sm {
+  clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+}
+
+.cut-md {
+  clip-path: polygon(14px 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%, 0 14px);
+}
+
+.cut-lg {
+  clip-path: polygon(20px 0, 100% 0, 100% calc(100% - 20px), calc(100% - 20px) 100%, 0 100%, 0 20px);
+}
+
+/* Il clip-path taglierebbe l'outline esterno: sugli elementi smussati il focus va all'interno */
+.cut-sm:focus-visible,
+.cut-md:focus-visible,
+.cut-lg:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -6px;
+}
+
+/* Scorrimento orizzontale senza barra visibile */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
