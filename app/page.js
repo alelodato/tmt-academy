@@ -5,6 +5,8 @@ import SectionHeading, { TextLink } from "@/components/SectionHeading";
 import SettoreCard from "@/components/SettoreCard";
 import DocenteCard from "@/components/DocenteCard";
 import PhotoPlaceholder from "@/components/PhotoPlaceholder";
+import Photo from "@/components/Photo";
+import Image from "next/image";
 import { ArrowRight, Compass, Layers, Mail, MapPin, Phone, Shield, Target, Chat } from "@/components/Icons";
 import { settori } from "@/lib/settori";
 import { contatti, federazione, social } from "@/lib/contatti";
@@ -41,9 +43,17 @@ export default function Home() {
       {/* 1. HERO */}
       <section
         aria-labelledby="hero-title"
-        className="relative flex min-h-[calc(100svh-84px)] items-center overflow-hidden bg-black bg-cover bg-center"
-        style={{ backgroundImage: "url(/hero.jpg)" }}
+        className="relative flex min-h-[calc(100svh-84px)] items-center overflow-hidden bg-black"
       >
+        <Image
+          src="/hero.jpg"
+          alt="Istruttore di TMT Academy durante un addestramento con il bastone davanti a un reparto di operatori in uniforme"
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover"
+          style={{ objectPosition: "60% 50%" }}
+        />
         <div aria-hidden="true" className="absolute inset-0 bg-black/60" />
         <CornerL className="left-4 top-4 border-l-2 border-t-2 lg:left-8 lg:top-8" />
         <CornerL className="right-4 top-4 border-r-2 border-t-2 lg:right-8 lg:top-8" />
@@ -102,9 +112,10 @@ export default function Home() {
       <section aria-labelledby="chi-siamo-title" className="bg-bone py-20 text-black lg:py-28">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
-            <PhotoPlaceholder
-              light
-              caption="istruttori e corsisti durante un addestramento sul campo"
+            <Photo
+              src="/home-chi-siamo.jpg"
+              alt="Lezione sul combat mindset in aula: il docente illustra le slide a una platea di operatori in uniforme"
+              position="60% 40%"
               className="aspect-[4/3] w-full"
             />
             <div>
@@ -178,7 +189,23 @@ export default function Home() {
               teoria.
             </p>
           </div>
-          <ul className="mt-12 grid gap-4 lg:grid-cols-3">
+          <div className="mt-12 grid grid-cols-2 gap-4">
+            <Photo
+              src="/home-metodo-tiro.jpg"
+              alt="Corsista in assetto tattico durante un'esercitazione di tiro con carabina"
+              position="50% 30%"
+              sizes="(min-width: 1024px) 40vw, 50vw"
+              className="aspect-[4/5] w-full lg:aspect-[4/3]"
+            />
+            <Photo
+              src="/home-metodo-workout.jpg"
+              alt="Allenamento funzionale con kettlebell in palestra"
+              position="50% 35%"
+              sizes="(min-width: 1024px) 40vw, 50vw"
+              className="aspect-[4/5] w-full lg:aspect-[4/3]"
+            />
+          </div>
+          <ul className="mt-4 grid gap-4 lg:grid-cols-3">
             {metodo.map(({ titolo, testo, icon: Icon }) => (
               <li key={titolo} className="cut-md bg-black p-8 text-bone">
                 <Icon className="h-8 w-8 text-sage" />

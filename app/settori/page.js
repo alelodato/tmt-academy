@@ -1,6 +1,6 @@
 import PageHero from "@/components/PageHero";
 import Button from "@/components/Button";
-import PhotoPlaceholder from "@/components/PhotoPlaceholder";
+import Photo from "@/components/Photo";
 import { ArrowRight } from "@/components/Icons";
 import { settori } from "@/lib/settori";
 import { contenuti } from "./contenuti";
@@ -62,8 +62,11 @@ export default function SettoriPage() {
                 <p className="mt-3 font-heading text-lg font-medium uppercase tracking-[0.08em] text-sage-light">
                   {s.sottotitolo}
                 </p>
-                <PhotoPlaceholder
-                  caption={`attività del settore ${s.nome.toLowerCase()}`}
+                <Photo
+                  src={s.immagine}
+                  alt={s.alt}
+                  position={s.posizione}
+                  sizes="(min-width: 1024px) 40vw, 100vw"
                   className="mt-8 aspect-[4/3] w-full"
                 />
               </div>

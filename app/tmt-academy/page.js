@@ -2,7 +2,7 @@ import Link from "next/link";
 import PageHero from "@/components/PageHero";
 import Eyebrow from "@/components/Eyebrow";
 import Button from "@/components/Button";
-import PhotoPlaceholder from "@/components/PhotoPlaceholder";
+import Photo from "@/components/Photo";
 import { ArrowRight } from "@/components/Icons";
 
 export const metadata = {
@@ -53,7 +53,12 @@ export default function TmtAcademyPage() {
               consapevoli, lucide e pronte ad affrontare situazioni critiche.
             </p>
           </div>
-          <PhotoPlaceholder light caption="lezione di mentalità tattica con i corsisti" className="aspect-[4/3] w-full" />
+          <Photo
+            src="/tmt-academy-tiro.jpg"
+            alt="Istruttore in esercitazione di tiro con la pistola verso i bersagli in un poligono all'aperto"
+            position="40% 50%"
+            className="aspect-[4/3] w-full"
+          />
         </div>
       </section>
 
@@ -83,6 +88,36 @@ export default function TmtAcademyPage() {
                 </Link>
               </li>
             ))}
+          </ul>
+
+          <ul className="mt-12 grid grid-cols-2 gap-3 lg:grid-cols-[2fr_1fr_1fr] lg:gap-4" aria-label="Foto dalle attività">
+            <li className="col-span-2 lg:col-span-1">
+              <Photo
+                src="/tmt-academy-self-defence.jpg"
+                alt="Addestramento con il bastone per operatori della Polizia di Stato guidato da un istruttore di TMT Academy"
+                position="45% 45%"
+                sizes="(min-width: 1024px) 50vw, 100vw"
+                className="aspect-[16/9] w-full lg:aspect-auto lg:h-full lg:min-h-80"
+              />
+            </li>
+            <li>
+              <Photo
+                src="/tmt-academy-survival.jpg"
+                alt="Istruttrice di survival che prepara un ramo lungo un sentiero tra i bambù"
+                position="50% 40%"
+                sizes="(min-width: 1024px) 25vw, 50vw"
+                className="aspect-[3/4] w-full lg:aspect-[3/5]"
+              />
+            </li>
+            <li>
+              <Photo
+                src="/tmt-academy-arrampicata.jpg"
+                alt="Operatore in mimetica che scende in corda doppia lungo una parete di roccia"
+                position="50% 40%"
+                sizes="(min-width: 1024px) 25vw, 50vw"
+                className="aspect-[3/4] w-full lg:aspect-[3/5]"
+              />
+            </li>
           </ul>
         </div>
       </section>

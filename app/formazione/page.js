@@ -2,6 +2,7 @@ import PageHero from "@/components/PageHero";
 import Button from "@/components/Button";
 import Eyebrow from "@/components/Eyebrow";
 import { Chat } from "@/components/Icons";
+import Photo from "@/components/Photo";
 import { contatti } from "@/lib/contatti";
 
 export const metadata = {
@@ -16,6 +17,7 @@ export const metadata = {
 const blocchi = [
   {
     titolo: "Perché la formazione fa la differenza",
+    foto: { src: "/formazione-differenza.jpg", alt: "Esercitazione in acqua: squadra con giubbotti di salvataggio che traina un carico di zaini", posizione: "50% 45%" },
     testo: (
       <p>
         In un contesto operativo la tecnica da sola non basta. Quando la situazione si fa critica, a decidere l’esito
@@ -27,6 +29,7 @@ const blocchi = [
   },
   {
     titolo: "Il ruolo di TMT Academy",
+    foto: { src: "/formazione-ruolo.jpg", alt: "Docente di TMT Academy durante una conferenza, accanto alle slide proiettate", posizione: "30% 40%" },
     testo: (
       <p>
         TMT Academy nasce per rispondere a questa esigenza. Il nostro approccio mette al centro la mentalità tattica e
@@ -38,6 +41,7 @@ const blocchi = [
   },
   {
     titolo: "Un metodo costruito sull’esperienza",
+    foto: { src: "/formazione-metodo.jpg", alt: "Istruttore di TMT Academy che corregge una tecnica di difesa durante un corso per agenti di polizia", posizione: "45% 40%" },
     testo: (
       <p>
         I nostri percorsi sono progettati da professionisti che conoscono il lavoro sul campo e portano in aula e in
@@ -48,6 +52,7 @@ const blocchi = [
   },
   {
     titolo: "Un valore per tutto il settore",
+    foto: { src: "/formazione-valore.jpg", alt: "Tiratrice con occhiali e cuffie protettive che mira con un fucile di precisione appoggiato su bipiede", posizione: "55% 45%" },
     testo: (
       <p>
         Una formazione seria alza il livello di chi opera e di chi si prepara a farlo. Per questo crediamo che realtà
@@ -93,6 +98,15 @@ export default function FormazionePage() {
               >
                 {b.titolo}
               </h2>
+              {b.foto && (
+                <Photo
+                  src={b.foto.src}
+                  alt={b.foto.alt}
+                  position={b.foto.posizione}
+                  sizes="(min-width: 1024px) 40vw, 100vw"
+                  className="mt-8 aspect-[4/3] w-full"
+                />
+              )}
             </div>
             <div className="border-l-4 border-sage pl-6 text-lg leading-relaxed text-stone lg:pt-4 lg:text-xl">
               {b.testo}
