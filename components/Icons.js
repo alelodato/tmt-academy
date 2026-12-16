@@ -119,3 +119,11 @@ export function Close(props) {
     </Svg>
   );
 }
+
+export function ChevronDown(props) {
+  return (
+    <Svg {...props} strokeWidth={2.2}>
+      <path d="m5 9 7 7 7-7" />
+    </Svg>
+  );
+}

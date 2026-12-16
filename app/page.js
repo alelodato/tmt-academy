@@ -71,7 +71,7 @@ export default function Home() {
             Formazione Professionale nell'ambito della sicurezza{" "}
             <span className="text-lichen">con esperti del settore</span>
           </h1>
-          <p className="mt-6 font-heading text-xl font-semibold uppercase tracking-[0.2em] text-sage-light lg:text-2xl">
+          <p className="mt-6 font-heading text-xl font-semibold uppercase tracking-[0.2em] text-lichen lg:text-2xl">
             Your training is our mission
           </p>
           <p className="mt-2 font-heading text-base font-light uppercase tracking-[0.15em] text-stone lg:text-lg">
