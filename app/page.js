@@ -277,13 +277,21 @@ export default function Home() {
                 <span className="sr-only">(si apre in una nuova scheda)</span>
               </Button>
             </div>
-            <div
-              role="img"
-              aria-label="Logo della Federazione Italiana Tacticon da inserire"
-              className="cut-md flex h-36 w-36 items-center justify-center border-2 border-dashed border-lichen font-heading text-sm font-semibold tracking-[0.2em] text-lichen lg:h-44 lg:w-44"
+            <a
+              href={federazione.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block w-32 shrink-0 transition-transform hover:-translate-y-1 lg:w-44"
             >
-              LOGO FITC
-            </div>
+              <Image
+                src="/logo-fitc.png"
+                alt="Logo FITC, Federazione Italiana Tacticon: vai al sito della federazione (si apre in una nuova scheda)"
+                width={468}
+                height={600}
+                sizes="(min-width: 1024px) 176px, 128px"
+                className="h-auto w-full drop-shadow-xl"
+              />
+            </a>
           </div>
 
           {/* 9. LIBRI */}
