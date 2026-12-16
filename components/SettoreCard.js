@@ -24,7 +24,7 @@ export default function SettoreCard({ settore }) {
           </h3>
           <p className="mt-1 text-sm text-stone">{settore.sottotitolo}</p>
         </div>
-        <ArrowRight className="h-6 w-6 shrink-0 text-sage transition-transform group-hover:translate-x-1" />
+        <ArrowRight className="h-6 w-6 shrink-0 text-sage-light transition-transform group-hover:translate-x-1" />
       </article>
     </Link>
   );

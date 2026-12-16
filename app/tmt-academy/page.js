@@ -84,7 +84,7 @@ export default function TmtAcademyPage() {
                     </strong>
                     : {p.testo}
                   </span>
-                  <ArrowRight className="mt-1 h-5 w-5 shrink-0 text-sage transition-transform group-hover:translate-x-1" />
+                  <ArrowRight className="mt-1 h-5 w-5 shrink-0 text-sage-light transition-transform group-hover:translate-x-1" />
                 </Link>
               </li>
             ))}

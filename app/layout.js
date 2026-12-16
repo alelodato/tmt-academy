@@ -44,7 +44,7 @@ const jsonLd = {
   name: "TMT Academy",
   alternateName: "Tactical Mindset Training Academy",
   url: siteUrl,
-  logo: `${siteUrl}/logo.svg`,
+  logo: `${siteUrl}/logo.png`,
   email: contatti.email,
   telephone: "+393386855746",
   address: {

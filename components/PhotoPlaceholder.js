@@ -10,7 +10,7 @@ export default function PhotoPlaceholder({ caption, className = "", light = fals
       style={{
         backgroundImage: light
           ? "repeating-linear-gradient(135deg, transparent 0 14px, rgba(47,74,40,0.07) 14px 15px)"
-          : "repeating-linear-gradient(135deg, transparent 0 14px, rgba(98,136,125,0.12) 14px 15px)",
+          : "repeating-linear-gradient(135deg, transparent 0 14px, rgba(78,90,82,0.18) 14px 15px)",
       }}
     >
       <span className="m-3 border-l-2 border-sage bg-black/70 px-3 py-1.5 font-body text-xs leading-snug text-stone">

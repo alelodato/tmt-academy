@@ -31,7 +31,7 @@ export default function MobileMenu() {
         aria-expanded={open}
         aria-controls="menu-mobile"
         aria-label={open ? "Chiudi il menu" : "Apri il menu"}
-        className="cut-sm flex h-12 w-12 items-center justify-center bg-sage text-black"
+        className="cut-sm flex h-12 w-12 items-center justify-center bg-sage text-bone"
       >
         {open ? <Close className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
       </button>

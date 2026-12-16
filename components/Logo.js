@@ -1,15 +1,16 @@
 import Image from "next/image";
 
-// Sostituire /logo.svg con il logo definitivo (es. /logo.png)
-export const LOGO_SRC = "/logo.svg";
+export const LOGO_SRC = "/logo.png";
+// Proporzioni del file /logo.png (365 × 526)
+const RATIO = 526 / 365;
 
 export default function Logo({ size = 48, className = "" }) {
   return (
     <Image
       src={LOGO_SRC}
-      alt="Logo TMT Academy, scudo con la sigla TMT"
+      alt="Logo TMT Academy: scudo con aquila e motto Scientia et Securitas"
       width={size}
-      height={Math.round(size * 1.16)}
+      height={Math.round(size * RATIO)}
       className={className}
       priority
     />

@@ -8,7 +8,7 @@ import { settori } from "@/lib/settori";
 const WEB3FORMS_URL = "https://api.web3forms.com/submit";
 
 const inputClass =
-  "mt-2 w-full border-0 border-b-2 border-stone/40 bg-black px-4 py-3 text-bone placeholder:text-stone/60 focus:border-sage focus:outline-none focus-visible:outline-2 focus-visible:outline-sage";
+  "mt-2 w-full border-0 border-b-2 border-stone/40 bg-black px-4 py-3 text-bone placeholder:text-stone/60 focus:border-sage-light focus:outline-none focus-visible:outline-2 focus-visible:outline-sage-light";
 const labelClass = "font-heading text-sm font-semibold uppercase tracking-[0.15em] text-sage-light";
 
 export default function ContactForm() {
@@ -154,7 +154,7 @@ export default function ContactForm() {
       <button
         type="submit"
         disabled={status === "sending"}
-        className="cut-md mt-8 inline-flex items-center justify-center bg-sage px-8 py-3.5 font-heading text-base font-semibold uppercase tracking-[0.12em] text-black transition-colors hover:bg-sage-light disabled:opacity-60"
+        className="cut-md mt-8 inline-flex items-center justify-center bg-sage px-8 py-3.5 font-heading text-base font-semibold uppercase tracking-[0.12em] text-bone transition-colors hover:bg-[#5c6a61] disabled:opacity-60"
       >
         {status === "sending" ? "Invio in corso…" : "Invia richiesta"}
       </button>

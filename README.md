@@ -36,8 +36,8 @@ app/                 pagine (App Router)
   sitemap.js robots.js
 components/          Navbar, Footer, Button, Eyebrow, SectionHeading, SettoreCard,
                      DocenteCard, PhotoPlaceholder, PageHero, ContactForm, Icons…
-lib/                 settori.js, contatti.js (dati condivisi, navigazione, social)
-public/              immagini in root (hero.jpg, logo.svg)
+lib/                 settori.js, contatti.js, libri.js (dati condivisi, navigazione, social)
+public/              immagini in root (hero.jpg, logo.png, foto e copertine)
 docs/                testi del cliente (.docx)
 next.config.js       config + array redirects per i 301 dal vecchio sito WordPress
 ```

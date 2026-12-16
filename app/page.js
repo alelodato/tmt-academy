@@ -4,11 +4,11 @@ import Eyebrow from "@/components/Eyebrow";
 import SectionHeading, { TextLink } from "@/components/SectionHeading";
 import SettoreCard from "@/components/SettoreCard";
 import DocenteCard from "@/components/DocenteCard";
-import PhotoPlaceholder from "@/components/PhotoPlaceholder";
 import Photo from "@/components/Photo";
 import Image from "next/image";
 import { ArrowRight, Compass, Layers, Mail, MapPin, Phone, Shield, Target, Chat } from "@/components/Icons";
 import { settori } from "@/lib/settori";
+import { libri } from "@/lib/libri";
 import { contatti, federazione, social } from "@/lib/contatti";
 
 export const metadata = {
@@ -61,7 +61,7 @@ export default function Home() {
         <CornerL className="bottom-4 right-4 border-b-2 border-r-2 lg:bottom-8 lg:right-8" />
 
         <div className="relative mx-auto w-full max-w-7xl px-6 py-20 lg:px-16">
-          <p className="cut-sm inline-block bg-sage px-4 py-1.5 font-heading text-sm font-bold uppercase tracking-[0.25em] text-black">
+          <p className="cut-sm inline-block bg-sage px-4 py-1.5 font-heading text-sm font-bold uppercase tracking-[0.25em] text-bone">
             TMT ACADEMY
           </p>
           <h1
@@ -149,7 +149,7 @@ export default function Home() {
             <ul className="mt-8 grid gap-6 lg:grid-cols-3">
               {destinatari.map(({ icon: Icon, testo }) => (
                 <li key={testo} className="flex items-start gap-4">
-                  <span className="cut-sm flex h-12 w-12 shrink-0 items-center justify-center bg-sage text-black">
+                  <span className="cut-sm flex h-12 w-12 shrink-0 items-center justify-center bg-sage text-bone">
                     <Icon className="h-6 w-6" />
                   </span>
                   <span className="pt-2.5 text-lg leading-snug">{testo}</span>
@@ -208,7 +208,7 @@ export default function Home() {
           <ul className="mt-4 grid gap-4 lg:grid-cols-3">
             {metodo.map(({ titolo, testo, icon: Icon }) => (
               <li key={titolo} className="cut-md bg-black p-8 text-bone">
-                <Icon className="h-8 w-8 text-sage" />
+                <Icon className="h-8 w-8 text-sage-light" />
                 <h3 className="mt-6 font-heading text-2xl font-bold uppercase tracking-[0.1em] text-sage-light">
                   {titolo}
                 </h3>
@@ -286,23 +286,46 @@ export default function Home() {
             </div>
           </div>
 
-          {/* 9. LIBRO */}
-          <div className="mt-16 grid gap-8 lg:mt-24 lg:grid-cols-[280px_1fr] lg:items-center lg:gap-14">
-            <PhotoPlaceholder light caption="copertina del primo libro della collana" className="aspect-[2/3] w-48 lg:w-full" />
-            <div>
-              <Eyebrow light>COLLANA TMT ACADEMY</Eyebrow>
-              <h2 className="mt-3 font-heading text-3xl font-bold uppercase leading-none lg:text-5xl">
-                Acquista il primo libro della collana TMT Academy!
-              </h2>
-              <p className="mt-5 text-lg text-[#2a2d2c]">Titolo e breve descrizione del libro.</p>
-              <Button
-                href={`mailto:${contatti.email}?subject=${encodeURIComponent("Richiesta libro collana TMT Academy")}`}
-                variant="dark"
-                className="mt-8"
-              >
-                <Mail className="h-4 w-4" /> RICHIEDILO VIA EMAIL
-              </Button>
-            </div>
+          {/* 9. LIBRI */}
+          <div className="mt-16 lg:mt-24">
+            <Eyebrow light>COLLANA TMT ACADEMY</Eyebrow>
+            <h2 className="mt-3 font-heading text-3xl font-bold uppercase leading-none lg:text-5xl">
+              Acquista i libri della collana TMT Academy!
+            </h2>
+            <ul className="mt-10 grid gap-6 lg:grid-cols-2 lg:gap-8">
+              {libri.map((libro) => (
+                <li key={libro.slug} className="cut-lg flex flex-col gap-5 bg-[#e4e3dc] p-5 sm:flex-row lg:gap-7 lg:p-7">
+                  <div className="relative aspect-[900/1277] w-40 shrink-0 self-start shadow-lg sm:w-36 lg:w-44">
+                    <Image
+                      src={libro.copertina}
+                      alt={libro.alt}
+                      fill
+                      sizes="(min-width: 1024px) 176px, 144px"
+                      className="object-cover"
+                    />
+                  </div>
+                  <div className="flex min-w-0 flex-col">
+                    <p className="font-heading text-sm font-semibold uppercase tracking-[0.2em] text-olive">
+                      {libro.autore}
+                    </p>
+                    <h3 className="mt-1 font-heading text-xl font-bold uppercase leading-tight lg:text-2xl">
+                      {libro.titolo}
+                    </h3>
+                    <p className="mt-2 font-medium text-[#2a2d2c]">{libro.sottotitolo}</p>
+                    <p className="mt-2 text-sm text-[#4a4d4c]">{libro.note}</p>
+                    <div className="mt-auto pt-5">
+                      <Button
+                        href={`mailto:${contatti.email}?subject=${encodeURIComponent(`Richiesta libro: ${libro.titolo}`)}`}
+                        variant="dark"
+                        className="px-4 text-sm lg:px-6"
+                      >
+                        <Mail className="h-4 w-4" /> RICHIEDILO VIA EMAIL
+                      </Button>
+                    </div>
+                  </div>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>
@@ -325,7 +348,7 @@ export default function Home() {
           </a>
           <div className="mt-6 flex flex-col items-center gap-3 text-stone lg:flex-row lg:justify-center lg:gap-8">
             <a href={contatti.telefonoHref} className="inline-flex items-center gap-2 hover:text-bone">
-              <Phone className="h-5 w-5 text-sage" /> {contatti.telefono}
+              <Phone className="h-5 w-5 text-sage-light" /> {contatti.telefono}
             </a>
             <a
               href={contatti.mapsLink}
@@ -333,7 +356,7 @@ export default function Home() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 hover:text-bone"
             >
-              <MapPin className="h-5 w-5 text-sage" /> {contatti.indirizzoCompleto}
+              <MapPin className="h-5 w-5 text-sage-light" /> {contatti.indirizzoCompleto}
             </a>
           </div>
 
@@ -342,7 +365,7 @@ export default function Home() {
               <li key={s.nome}>
                 <a
                   href={s.href}
-                  className="cut-sm block bg-graphite px-4 py-2 font-heading text-sm font-semibold uppercase tracking-[0.12em] text-sage-light hover:bg-sage hover:text-black"
+                  className="cut-sm block bg-graphite px-4 py-2 font-heading text-sm font-semibold uppercase tracking-[0.12em] text-sage-light hover:bg-sage hover:text-bone"
                 >
                   {s.nome}
                 </a>

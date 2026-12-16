@@ -37,7 +37,7 @@ export default function ContattiPage() {
                     {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                     className="cut-md flex items-center gap-4 bg-graphite p-5 transition-colors hover:bg-[#1b201e]"
                   >
-                    <span className="cut-sm flex h-12 w-12 shrink-0 items-center justify-center bg-sage text-black">
+                    <span className="cut-sm flex h-12 w-12 shrink-0 items-center justify-center bg-sage text-bone">
                       <Icon className="h-6 w-6" />
                     </span>
                     <span>
@@ -61,7 +61,7 @@ export default function ContattiPage() {
                 <li key={s.nome}>
                   <a
                     href={s.href}
-                    className="cut-sm block bg-graphite px-4 py-2 font-heading text-sm font-semibold uppercase tracking-[0.12em] text-sage-light hover:bg-sage hover:text-black"
+                    className="cut-sm block bg-graphite px-4 py-2 font-heading text-sm font-semibold uppercase tracking-[0.12em] text-sage-light hover:bg-sage hover:text-bone"
                   >
                     {s.nome}
                   </a>

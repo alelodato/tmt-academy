@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const variants = {
   primary: "bg-amber text-black hover:bg-[#d4ab70]",
-  sage: "bg-sage text-black hover:bg-sage-light",
+  sage: "bg-sage text-bone hover:bg-[#5c6a61]",
   light: "bg-bone text-black hover:bg-white",
   dark: "bg-black text-bone hover:bg-graphite",
 };

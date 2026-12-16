@@ -80,7 +80,7 @@ export default async function Footer() {
               <li key={s.nome}>
                 <a
                   href={s.href}
-                  className="cut-sm block bg-black px-3 py-1.5 font-heading text-xs font-semibold uppercase tracking-[0.12em] text-sage-light hover:bg-sage hover:text-black"
+                  className="cut-sm block bg-black px-3 py-1.5 font-heading text-xs font-semibold uppercase tracking-[0.12em] text-sage-light hover:bg-sage hover:text-bone"
                 >
                   {s.nome}
                 </a>
