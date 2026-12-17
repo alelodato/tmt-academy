@@ -1,8 +1,8 @@
 import Image from "next/image";
 
-export const LOGO_SRC = "/logo.png";
-// Proporzioni del file /logo.png (365 × 526)
-const RATIO = 526 / 365;
+export const LOGO_SRC = "/logo-tmt.png";
+// Proporzioni del file /logo-tmt.png (361 × 521)
+const RATIO = 521 / 361;
 
 export default function Logo({ size = 48, className = "" }) {
   return (

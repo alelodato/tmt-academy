@@ -5,10 +5,12 @@ import SectionHeading, { TextLink } from "@/components/SectionHeading";
 import SettoreCard from "@/components/SettoreCard";
 import DocenteCard from "@/components/DocenteCard";
 import Photo from "@/components/Photo";
+import PatchWall from "@/components/PatchWall";
 import Image from "next/image";
 import { ArrowRight, Compass, Layers, Mail, MapPin, Phone, Shield, Target, Chat } from "@/components/Icons";
 import { settori } from "@/lib/settori";
 import { libri } from "@/lib/libri";
+import { partner } from "@/lib/partner";
 import { contatti, federazione, social } from "@/lib/contatti";
 
 export const metadata = {
@@ -31,7 +33,6 @@ const metodo = [
 ];
 
 const docenti = Array.from({ length: 6 }, (_, i) => ({ id: i }));
-const partner = Array.from({ length: 8 }, (_, i) => i + 1);
 
 function CornerL({ className }) {
   return <span aria-hidden="true" className={`pointer-events-none absolute h-10 w-10 border-lichen lg:h-16 lg:w-16 ${className}`} />;
@@ -245,19 +246,10 @@ export default function Home() {
       {/* 7. PARTNER */}
       <section aria-labelledby="partner-title" className="bg-bone py-20 text-black lg:py-28">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
-          <SectionHeading eyebrow="PARTNER" id="partner-title" title="Collaborano con noi" light />
-          <ul className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:gap-4">
-            {partner.map((n) => (
-              <li
-                key={n}
-                className="cut-md flex aspect-[3/2] items-center justify-center bg-[#e4e3dc] font-heading text-sm font-semibold uppercase tracking-[0.2em] text-olive"
-              >
-                <span role="img" aria-label={`Logo partner ${n} da inserire`}>
-                  LOGO PARTNER {n}
-                </span>
-              </li>
-            ))}
-          </ul>
+          <SectionHeading eyebrow="PARTNER" id="partner-title" title="I nostri partner" light />
+          <div className="mt-10 lg:mt-14">
+            <PatchWall partner={partner} />
+          </div>
 
           {/* 8. FEDERAZIONE */}
           <div className="cut-lg mt-16 grid gap-8 bg-olive p-8 text-bone lg:mt-24 lg:grid-cols-[1fr_auto] lg:items-center lg:p-14">
@@ -284,10 +276,10 @@ export default function Home() {
               className="block w-32 shrink-0 transition-transform hover:-translate-y-1 lg:w-44"
             >
               <Image
-                src="/logo-fitc.png"
+                src="/partner-fitc.png"
                 alt="Logo FITC, Federazione Italiana Tacticon: vai al sito della federazione (si apre in una nuova scheda)"
-                width={468}
-                height={600}
+                width={367}
+                height={472}
                 sizes="(min-width: 1024px) 176px, 128px"
                 className="h-auto w-full drop-shadow-xl"
               />

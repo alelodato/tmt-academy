@@ -25,7 +25,7 @@ npm run lint
 ```
 app/                 pagine (App Router)
   layout.js          font, metadata globali, JSON-LD, Navbar e Footer
-  globals.css        palette (@theme), font, classi .cut-sm/.cut-md/.cut-lg
+  globals.css        palette (@theme), font, classi .cut-sm/.cut-md/.cut-lg, muro delle patch (.velcro, .patch)
   page.js            Home
   tmt-academy/       testo di docs/TMT_ACADEMY.docx
   settori/           page.js + contenuti.js (testo di docs/SETTORI.docx)
@@ -35,12 +35,18 @@ app/                 pagine (App Router)
   privacy/ cookie/   segnaposto per gli embed iubenda
   sitemap.js robots.js
 components/          Navbar, Footer, Button, Eyebrow, SectionHeading, SettoreCard,
-                     DocenteCard, PhotoPlaceholder, PageHero, ContactForm, Icons…
-lib/                 settori.js, contatti.js, libri.js (dati condivisi, navigazione, social)
-public/              immagini in root (hero.jpg, logo.png, foto e copertine)
-docs/                testi del cliente (.docx)
+                     DocenteCard, PhotoPlaceholder, PageHero, PatchWall, ContactForm, Icons…
+lib/                 settori.js, contatti.js, libri.js, partner.js (dati condivisi, navigazione, social)
+public/              immagini in root (hero.jpg, logo-tmt.png, partner-*.png, foto e copertine)
+docs/                testi del cliente ed elenco partner (.docx)
 next.config.js       config + array redirects per i 301 dal vecchio sito WordPress
 ```
+
+## Partner
+
+I partner della home sono in `lib/partner.js`, nell'ordine di `docs/Elenco_Loghi_PARTNER_TMT.docx`.
+Per aggiungerne uno: logo PNG con sfondo trasparente in `public/partner-<slug>.png` (lato lungo circa 420 px)
+e una nuova voce nell'array. Con `href: null` la patch viene mostrata senza link.
 
 Convenzioni: solo JavaScript; mobile first con layout desktop da `lg:`; niente classi Tailwind dinamiche;
 testi del cliente riportati parola per parola.
