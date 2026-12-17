@@ -70,6 +70,9 @@ export default async function Footer() {
               {contatti.telefono}
             </a>
             <p>
+              <span className="mb-1 block font-heading text-xs font-semibold uppercase tracking-[0.2em] text-sage-light">
+                Sede legale
+              </span>
               {contatti.indirizzo}
               <br />
               {contatti.cap} {contatti.citta}

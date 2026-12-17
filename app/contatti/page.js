@@ -8,7 +8,7 @@ import { contatti, social } from "@/lib/contatti";
 export const metadata = {
   title: "Contatti",
   description:
-    "Contatta TMT Academy per informazioni su corsi, iscrizioni e collaborazioni. Via S. Marescotti 55, 01100 Viterbo · info@tmt-academy.com · +39 338 685 5746.",
+    "Contatta TMT Academy per informazioni su corsi, iscrizioni e collaborazioni. Sede legale: Via S. Marescotti 55, 01100 Viterbo · info@tmt-academy.com · +39 338 685 5746.",
   alternates: { canonical: "/contatti" },
   openGraph: { title: "Contatti | TMT Academy", url: "/contatti" },
 };
@@ -16,7 +16,7 @@ export const metadata = {
 const recapiti = [
   { icon: Mail, label: "Email", valore: contatti.email, href: `mailto:${contatti.email}` },
   { icon: Phone, label: "Telefono", valore: contatti.telefono, href: contatti.telefonoHref },
-  { icon: MapPin, label: "Sede", valore: contatti.indirizzoCompleto, href: contatti.mapsLink, external: true },
+  { icon: MapPin, label: "Sede legale", valore: contatti.indirizzoCompleto, href: contatti.mapsLink, external: true },
 ];
 
 export default function ContattiPage() {
@@ -44,7 +44,7 @@ export default function ContattiPage() {
                       <span className="block font-heading text-sm font-semibold uppercase tracking-[0.2em] text-lichen">
                         {label}
                       </span>
-                      <span className="block break-all text-lg text-bone">{valore}</span>
+                      <span className="block wrap-anywhere text-lg text-bone">{valore}</span>
                     </span>
                   </a>
                 </li>
@@ -72,7 +72,7 @@ export default function ContattiPage() {
             <div className="cut-md mt-8 overflow-hidden bg-graphite">
               <iframe
                 src={contatti.mapsEmbed}
-                title={`Mappa: TMT Academy, ${contatti.indirizzoCompleto}`}
+                title={`Mappa: sede legale di TMT Academy, ${contatti.indirizzoCompleto}`}
                 className="block h-72 w-full border-0 grayscale lg:h-80"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"

@@ -356,7 +356,7 @@ export default function Home() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 hover:text-bone"
             >
-              <MapPin className="h-5 w-5 text-sage-light" /> {contatti.indirizzoCompleto}
+              <MapPin className="h-5 w-5 shrink-0 text-sage-light" /> Sede legale: {contatti.indirizzoCompleto}
             </a>
           </div>
 
