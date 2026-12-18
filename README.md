@@ -29,18 +29,24 @@ app/                 pagine (App Router)
   page.js            Home
   tmt-academy/       testo di docs/TMT_ACADEMY.docx
   settori/           page.js + contenuti.js (testo di docs/SETTORI.docx)
-  docenti/           griglia docenti (segnaposto)
+  docenti/           griglia docenti (dati in lib/docenti.js)
   formazione/        testo di docs/FORMAZIONE.docx
-  contatti/          recapiti, mappa e form Web3Forms
+  contatti/          recapiti e form Web3Forms
   privacy/ cookie/   segnaposto per gli embed iubenda
   sitemap.js robots.js
 components/          Navbar, Footer, Button, Eyebrow, SectionHeading, SettoreCard,
-                     DocenteCard, PhotoPlaceholder, PageHero, PartnerGrid, BannerSocial, Social, ContactForm, Icons…
-lib/                 settori.js, contatti.js, libri.js, partner.js (dati condivisi, navigazione, social)
+                     DocenteCard, Photo, PageHero, PartnerGrid, BannerSocial, Social, ContactForm, Icons…
+lib/                 settori.js, contatti.js, libri.js, partner.js, docenti.js (dati condivisi, navigazione, social)
 public/              immagini in root (hero.jpg, logo-tmt.png, partner-*.png, foto e copertine)
-docs/                testi del cliente ed elenco partner (.docx)
+docs/                testi del cliente, elenco partner e docenti (.docx)
 next.config.js       config + array redirects per i 301 dal vecchio sito WordPress
 ```
+
+## Docenti
+
+I docenti sono in `lib/docenti.js`, nell'ordine di `docs/DOCENTI_foto.docx`, con nomi e discipline come scritti dal cliente.
+Foto in `public/docente-<slug>.jpg` (verticale, circa 800 px di larghezza); con `foto: null` la card mostra le iniziali.
+In home scorrono solo i docenti con la foto.
 
 ## Partner
 

@@ -1,6 +1,7 @@
 import PageHero from "@/components/PageHero";
 import DocenteCard from "@/components/DocenteCard";
 import Button from "@/components/Button";
+import { docenti } from "@/lib/docenti";
 
 export const metadata = {
   title: "Docenti",
@@ -10,15 +11,6 @@ export const metadata = {
   openGraph: { title: "Docenti | TMT Academy", url: "/docenti" },
 };
 
-// Segnaposto: sostituire con i docenti reali. Il campo "settore" (slug di lib/settori.js)
-// servirà per il filtro per settore che verrà aggiunto in seguito.
-const docenti = Array.from({ length: 6 }, (_, i) => ({
-  id: i + 1,
-  nome: "NOME COGNOME",
-  settore: "Settore",
-  ruolo: "Ruolo",
-}));
-
 export default function DocentiPage() {
   return (
     <>
@@ -26,10 +18,10 @@ export default function DocentiPage() {
 
       <section aria-label="Elenco docenti" className="bg-graphite py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
-          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
+          <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 lg:gap-6">
             {docenti.map((d) => (
-              <li key={d.id}>
-                <DocenteCard nome={d.nome} settore={d.settore} ruolo={d.ruolo} className="bg-black" />
+              <li key={d.slug}>
+                <DocenteCard docente={d} className="bg-black" />
               </li>
             ))}
           </ul>

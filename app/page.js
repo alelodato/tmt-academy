@@ -13,6 +13,7 @@ import { ArrowRight, Compass, Layers, Mail, MapPin, Shield, Target, Chat } from 
 import { settori } from "@/lib/settori";
 import { libri } from "@/lib/libri";
 import { partner } from "@/lib/partner";
+import { docenti } from "@/lib/docenti";
 import { contatti, federazione, social } from "@/lib/contatti";
 
 export const metadata = {
@@ -34,7 +35,8 @@ const metodo = [
   { titolo: "SICURO", testo: "Attenzione costante a sicurezza e responsabilità", icon: Shield },
 ];
 
-const docenti = Array.from({ length: 6 }, (_, i) => ({ id: i }));
+// In home scorrono solo i docenti di cui c'è già la foto
+const docentiConFoto = docenti.filter((d) => d.foto);
 
 function CornerL({ className }) {
   return <span aria-hidden="true" className={`pointer-events-none absolute h-10 w-10 border-lichen lg:h-16 lg:w-16 ${className}`} />;
@@ -239,9 +241,9 @@ export default function Home() {
         </div>
         <div className="mx-auto max-w-7xl lg:px-8">
           <ul className="no-scrollbar mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-2 lg:px-0">
-            {docenti.map((d) => (
-              <li key={d.id} className="w-64 shrink-0 snap-start lg:w-72">
-                <DocenteCard />
+            {docentiConFoto.map((d) => (
+              <li key={d.slug} className="w-64 shrink-0 snap-start lg:w-72">
+                <DocenteCard docente={d} sizes="288px" />
               </li>
             ))}
           </ul>
