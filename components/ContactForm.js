@@ -27,7 +27,7 @@ export default function ContactForm() {
 
     if (!accessKey) {
       setStatus("error");
-      setErrore("Il modulo non è ancora configurato. Scrivici a info@tmt-academy.com.");
+      setErrore("Il modulo non è ancora configurato. Scrivici a info@tmtacademy.it.");
       return;
     }
 
@@ -60,7 +60,7 @@ export default function ContactForm() {
       form.reset();
     } catch {
       setStatus("error");
-      setErrore("Si è verificato un errore durante l'invio. Riprova o scrivici a info@tmt-academy.com.");
+      setErrore("Si è verificato un errore durante l'invio. Riprova o scrivici a info@tmtacademy.it.");
     }
   }
 

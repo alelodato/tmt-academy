@@ -9,7 +9,7 @@ import { SocialIcon, SocialLink } from "@/components/Social";
 export const metadata = {
   title: "Contatti",
   description:
-    "Contatta TMT Academy per informazioni su corsi, iscrizioni e collaborazioni. Sede legale: Via S. Marescotti 55, 01100 Viterbo · info@tmt-academy.com · +39 338 685 5746.",
+    "Contatta TMT Academy per informazioni su corsi, iscrizioni e collaborazioni. Sede legale: Via S. Marescotti 55, 01100 Viterbo · info@tmtacademy.it · +39 338 685 5746.",
   alternates: { canonical: "/contatti" },
   openGraph: { title: "Contatti | TMT Academy", url: "/contatti" },
 };
