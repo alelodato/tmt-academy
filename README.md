@@ -1,6 +1,6 @@
 # TMT Academy
 
-Sito di **TMT Academy – Tactical Mindset Training Academy** (Viterbo).
+Sito di **TMT Academy – Tactical Mindset Training Academy** (Roma).
 Next.js (App Router, JavaScript) · Tailwind CSS v4 · ESLint.
 
 ## Avvio

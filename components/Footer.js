@@ -3,7 +3,7 @@ import { cacheLife } from "next/cache";
 import Logo from "./Logo";
 import { contatti, federazione, navigazione, social } from "@/lib/contatti";
 import { SocialIcon, SocialLink, WhatsAppNumero } from "./Social";
-import { ArrowUpRight } from "./Icons";
+import { ArrowUpRight, MapPin } from "./Icons";
 
 async function getAnno() {
   "use cache";
@@ -73,13 +73,9 @@ export default async function Footer() {
               iconClassName="h-4 w-4"
               notaClassName="font-heading text-xs font-semibold uppercase tracking-[0.15em] text-sage-light"
             />
-            <p>
-              <span className="mb-1 block font-heading text-xs font-semibold uppercase tracking-[0.2em] text-sage-light">
-                Sede legale
-              </span>
-              {contatti.indirizzo}
-              <br />
-              {contatti.cap} {contatti.citta}
+            <p className="flex items-center gap-2">
+              <MapPin className="h-4 w-4 shrink-0 text-sage-light" />
+              {contatti.citta}
             </p>
           </address>
           <ul className="mt-6 flex flex-wrap gap-2" aria-label="Social">

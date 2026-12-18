@@ -19,7 +19,7 @@ const barlow = Barlow({
 });
 
 const descrizione =
-  "TMT Academy, Tactical Mindset Training Academy di Viterbo: formazione professionale nell'ambito della sicurezza con esperti del settore.";
+  "TMT Academy, Tactical Mindset Training Academy di Roma: formazione professionale nell'ambito della sicurezza con esperti del settore.";
 
 export const metadata = {
   metadataBase: new URL(siteUrl),
@@ -49,10 +49,8 @@ const jsonLd = {
   telephone: "+393518303381",
   address: {
     "@type": "PostalAddress",
-    streetAddress: contatti.indirizzo,
-    postalCode: contatti.cap,
     addressLocality: contatti.citta,
-    addressRegion: "VT",
+    addressRegion: "RM",
     addressCountry: "IT",
   },
 };

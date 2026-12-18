@@ -16,9 +16,9 @@ import { partner } from "@/lib/partner";
 import { contatti, federazione, social } from "@/lib/contatti";
 
 export const metadata = {
-  title: { absolute: "TMT Academy · Tactical Mindset Training Academy | Viterbo" },
+  title: { absolute: "TMT Academy · Tactical Mindset Training Academy | Roma" },
   description:
-    "Formazione Professionale nell'ambito della sicurezza con esperti del settore. Mindset, Firearms, Self Defence, Workout, Survival & Prepping, First Aid e attività complementari a Viterbo.",
+    "Formazione Professionale nell'ambito della sicurezza con esperti del settore. Mindset, Firearms, Self Defence, Workout, Survival & Prepping, First Aid e attività complementari a Roma.",
   alternates: { canonical: "/" },
 };
 
@@ -353,14 +353,9 @@ export default function Home() {
           </a>
           <div className="mt-6 flex flex-col items-center gap-3 text-stone lg:flex-row lg:justify-center lg:gap-8">
             <WhatsAppNumero className="hover:text-bone" notaClassName="text-lichen" />
-            <a
-              href={contatti.mapsLink}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 hover:text-bone"
-            >
-              <MapPin className="h-5 w-5 shrink-0 text-sage-light" /> Sede legale: {contatti.indirizzoCompleto}
-            </a>
+            <p className="inline-flex items-center gap-2">
+              <MapPin className="h-5 w-5 shrink-0 text-sage-light" /> {contatti.citta}
+            </p>
           </div>
 
           <ul className="mt-8 flex flex-wrap justify-center gap-2" aria-label="Social">

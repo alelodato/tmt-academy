@@ -13,7 +13,7 @@ function IconaWhatsApp({ className }) {
 export const metadata = {
   title: "Contatti",
   description:
-    "Contatta TMT Academy per informazioni su corsi, iscrizioni e collaborazioni. Sede legale: Via S. Marescotti 55, 01100 Viterbo · info@tmtacademy.it · WhatsApp +39 351 830 3381 (solo messaggi).",
+    "Contatta TMT Academy per informazioni su corsi, iscrizioni e collaborazioni. Roma · info@tmtacademy.it · WhatsApp +39 351 830 3381 (solo messaggi).",
   alternates: { canonical: "/contatti" },
   openGraph: { title: "Contatti | TMT Academy", url: "/contatti" },
 };
@@ -27,7 +27,7 @@ const recapiti = [
     href: contatti.whatsapp,
     external: true,
   },
-  { icon: MapPin, label: "Sede legale", valore: contatti.indirizzoCompleto, href: contatti.mapsLink, external: true },
+  { icon: MapPin, valore: contatti.citta },
 ];
 
 export default function ContattiPage() {
@@ -41,25 +41,38 @@ export default function ContattiPage() {
         <div className="mx-auto grid max-w-7xl gap-10 px-4 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16 lg:px-8">
           <div>
             <ul className="space-y-3">
-              {recapiti.map(({ icon: Icon, label, valore, href, external }) => (
-                <li key={label}>
-                  <a
-                    href={href}
-                    {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                    className="cut-md flex items-center gap-4 bg-graphite p-5 transition-colors hover:bg-[#1b201e]"
-                  >
+              {recapiti.map(({ icon: Icon, label, valore, href, external }) => {
+                const contenuto = (
+                  <>
                     <span className="cut-sm flex h-12 w-12 shrink-0 items-center justify-center bg-sage text-bone">
                       <Icon className="h-6 w-6" />
                     </span>
                     <span>
-                      <span className="block font-heading text-sm font-semibold uppercase tracking-[0.2em] text-lichen">
-                        {label}
-                      </span>
+                      {label && (
+                        <span className="block font-heading text-sm font-semibold uppercase tracking-[0.2em] text-lichen">
+                          {label}
+                        </span>
+                      )}
                       <span className="block wrap-anywhere text-lg text-bone">{valore}</span>
                     </span>
-                  </a>
-                </li>
-              ))}
+                  </>
+                );
+                return (
+                  <li key={valore}>
+                    {href ? (
+                      <a
+                        href={href}
+                        {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                        className="cut-md flex items-center gap-4 bg-graphite p-5 transition-colors hover:bg-[#1b201e]"
+                      >
+                        {contenuto}
+                      </a>
+                    ) : (
+                      <div className="cut-md flex items-center gap-4 bg-graphite p-5">{contenuto}</div>
+                    )}
+                  </li>
+                );
+              })}
             </ul>
 
             <Button href={contatti.whatsapp} variant="sage" external className="mt-6 w-full">
@@ -80,17 +93,6 @@ export default function ContattiPage() {
                 </li>
               ))}
             </ul>
-
-            <div className="cut-md mt-8 overflow-hidden bg-graphite">
-              <iframe
-                src={contatti.mapsEmbed}
-                title={`Mappa: sede legale di TMT Academy, ${contatti.indirizzoCompleto}`}
-                className="block h-72 w-full border-0 grayscale lg:h-80"
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                allowFullScreen
-              />
-            </div>
           </div>
 
           <div id="modulo">
