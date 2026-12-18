@@ -7,9 +7,9 @@ import DocenteCard from "@/components/DocenteCard";
 import Photo from "@/components/Photo";
 import PartnerGrid from "@/components/PartnerGrid";
 import BannerSocial from "@/components/BannerSocial";
-import { SocialIcon, SocialLink } from "@/components/Social";
+import { SocialIcon, SocialLink, WhatsAppNumero } from "@/components/Social";
 import Image from "next/image";
-import { ArrowRight, Compass, Layers, Mail, MapPin, Phone, Shield, Target, Chat } from "@/components/Icons";
+import { ArrowRight, Compass, Layers, Mail, MapPin, Shield, Target, Chat } from "@/components/Icons";
 import { settori } from "@/lib/settori";
 import { libri } from "@/lib/libri";
 import { partner } from "@/lib/partner";
@@ -115,7 +115,7 @@ export default function Home() {
       </section>
 
       {/* 3. CHI SIAMO */}
-      <section aria-labelledby="chi-siamo-title" className="bg-bone py-20 text-black lg:py-28">
+      <section aria-labelledby="chi-siamo-title" className="mimetico py-20 text-bone lg:py-28">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
             <Photo
@@ -125,24 +125,24 @@ export default function Home() {
               className="aspect-[4/3] w-full"
             />
             <div>
-              <Eyebrow light>CHI SIAMO</Eyebrow>
+              <Eyebrow>CHI SIAMO</Eyebrow>
               <h2
                 id="chi-siamo-title"
                 className="mt-3 font-heading text-4xl font-bold uppercase leading-none lg:text-6xl"
               >
                 TMT Academy
-                <span className="block text-olive">Tactical Mindset Training</span>
+                <span className="block text-lichen">Tactical Mindset Training</span>
               </h2>
               <p className="mt-6 text-lg font-semibold">
                 Non basta saper fare. Bisogna saper pensare e decidere sotto pressione.
               </p>
-              <p className="mt-4 text-lg leading-relaxed text-[#2a2d2c]">
+              <p className="mt-4 text-lg leading-relaxed text-bone/85">
                 TMT Academy è l’accademia di formazione dedicata allo sviluppo della mentalità tattica: un approccio
                 nato nel mondo del combattimento e oggi applicabile a ogni ambito della sicurezza. Alle competenze
                 tecniche affianchiamo in ogni corso un lavoro specifico sull’atteggiamento mentale, per formare persone
                 più consapevoli, lucide e pronte ad affrontare situazioni critiche.
               </p>
-              <TextLink href="/tmt-academy" light className="mt-8">
+              <TextLink href="/tmt-academy" className="mt-8">
                 SCOPRI L'ACCADEMIA
               </TextLink>
             </div>
@@ -185,11 +185,11 @@ export default function Home() {
       </section>
 
       {/* 5. IL METODO */}
-      <section aria-labelledby="metodo-title" className="bg-bone py-20 text-black lg:py-28">
+      <section aria-labelledby="metodo-title" className="mimetico py-20 text-bone lg:py-28">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
           <div className="grid gap-8 lg:grid-cols-2 lg:gap-16">
-            <SectionHeading eyebrow="IL METODO" id="metodo-title" title="Formazione sul campo" light />
-            <p className="text-lg leading-relaxed text-[#2a2d2c] lg:pt-10">
+            <SectionHeading eyebrow="IL METODO" id="metodo-title" title="Formazione sul campo" />
+            <p className="text-lg leading-relaxed text-bone/85 lg:pt-10">
               Crediamo che la conoscenza nasca dall’esperienza. Per questo i nostri docenti sono tutti professionisti con
               esperienza operativa e comprovata competenza. Con loro si impara ciò che funziona davvero, non solo la
               teoria.
@@ -222,7 +222,7 @@ export default function Home() {
               </li>
             ))}
           </ul>
-          <TextLink href="/formazione" light className="mt-10">
+          <TextLink href="/formazione" className="mt-10">
             LA NOSTRA FORMAZIONE
           </TextLink>
         </div>
@@ -249,9 +249,9 @@ export default function Home() {
       </section>
 
       {/* 7. PARTNER */}
-      <section aria-labelledby="partner-title" className="bg-bone py-20 text-black lg:py-28">
+      <section aria-labelledby="partner-title" className="mimetico py-20 text-bone lg:py-28">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
-          <SectionHeading eyebrow="PARTNER" id="partner-title" title="I nostri partner" light />
+          <SectionHeading eyebrow="PARTNER" id="partner-title" title="I nostri partner" />
           <div className="mt-10 lg:mt-14">
             <PartnerGrid partner={partner} />
           </div>
@@ -293,13 +293,13 @@ export default function Home() {
 
           {/* 9. LIBRI */}
           <div className="mt-16 lg:mt-24">
-            <Eyebrow light>COLLANA TMT ACADEMY</Eyebrow>
+            <Eyebrow>COLLANA TMT ACADEMY</Eyebrow>
             <h2 className="mt-3 font-heading text-3xl font-bold uppercase leading-none lg:text-5xl">
               Acquista i libri della collana TMT Academy!
             </h2>
             <ul className="mt-10 grid gap-6 lg:grid-cols-2 lg:gap-8">
               {libri.map((libro) => (
-                <li key={libro.slug} className="cut-lg flex flex-col gap-5 bg-[#e4e3dc] p-5 sm:flex-row lg:gap-7 lg:p-7">
+                <li key={libro.slug} className="cut-lg flex flex-col gap-5 bg-black/80 p-5 text-bone sm:flex-row lg:gap-7 lg:p-7">
                   <div className="relative aspect-[900/1277] w-40 shrink-0 self-start shadow-lg sm:w-36 lg:w-44">
                     <Image
                       src={libro.copertina}
@@ -310,18 +310,18 @@ export default function Home() {
                     />
                   </div>
                   <div className="flex min-w-0 flex-col">
-                    <p className="font-heading text-sm font-semibold uppercase tracking-[0.2em] text-olive">
+                    <p className="font-heading text-sm font-semibold uppercase tracking-[0.2em] text-lichen">
                       {libro.autore}
                     </p>
                     <h3 className="mt-1 font-heading text-xl font-bold uppercase leading-tight lg:text-2xl">
                       {libro.titolo}
                     </h3>
-                    <p className="mt-2 font-medium text-[#2a2d2c]">{libro.sottotitolo}</p>
-                    <p className="mt-2 text-sm text-[#4a4d4c]">{libro.note}</p>
+                    <p className="mt-2 font-medium text-bone/85">{libro.sottotitolo}</p>
+                    <p className="mt-2 text-sm text-stone">{libro.note}</p>
                     <div className="mt-auto pt-5">
                       <Button
                         href={`mailto:${contatti.email}?subject=${encodeURIComponent(`Richiesta libro: ${libro.titolo}`)}`}
-                        variant="dark"
+                        variant="sage"
                         className="px-4 text-sm lg:px-6"
                       >
                         <Mail className="h-4 w-4" /> RICHIEDILO VIA EMAIL
@@ -352,9 +352,7 @@ export default function Home() {
             {contatti.email}
           </a>
           <div className="mt-6 flex flex-col items-center gap-3 text-stone lg:flex-row lg:justify-center lg:gap-8">
-            <a href={contatti.telefonoHref} className="inline-flex items-center gap-2 hover:text-bone">
-              <Phone className="h-5 w-5 text-sage-light" /> {contatti.telefono}
-            </a>
+            <WhatsAppNumero className="hover:text-bone" notaClassName="text-lichen" />
             <a
               href={contatti.mapsLink}
               target="_blank"

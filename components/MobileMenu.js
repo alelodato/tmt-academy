@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { navigazione, contatti } from "@/lib/contatti";
 import { Close, Menu } from "./Icons";
+import { WhatsAppNumero } from "./Social";
 
 export default function MobileMenu() {
   const [open, setOpen] = useState(false);
@@ -66,9 +67,11 @@ export default function MobileMenu() {
             <a href={`mailto:${contatti.email}`} className="block text-lg text-bone">
               {contatti.email}
             </a>
-            <a href={contatti.telefonoHref} className="mt-1 block">
-              {contatti.telefono}
-            </a>
+            <WhatsAppNumero
+              notaSotto
+              className="mt-3"
+              notaClassName="font-heading text-xs font-semibold uppercase tracking-[0.15em] text-sage-light"
+            />
           </div>
         </nav>
       )}

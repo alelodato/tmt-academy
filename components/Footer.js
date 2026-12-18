@@ -2,7 +2,7 @@ import Link from "next/link";
 import { cacheLife } from "next/cache";
 import Logo from "./Logo";
 import { contatti, federazione, navigazione, social } from "@/lib/contatti";
-import { SocialIcon, SocialLink } from "./Social";
+import { SocialIcon, SocialLink, WhatsAppNumero } from "./Social";
 import { ArrowUpRight } from "./Icons";
 
 async function getAnno() {
@@ -67,9 +67,12 @@ export default async function Footer() {
             <a href={`mailto:${contatti.email}`} className="block hover:text-bone">
               {contatti.email}
             </a>
-            <a href={contatti.telefonoHref} className="block hover:text-bone">
-              {contatti.telefono}
-            </a>
+            <WhatsAppNumero
+              notaSotto
+              className="hover:text-bone"
+              iconClassName="h-4 w-4"
+              notaClassName="font-heading text-xs font-semibold uppercase tracking-[0.15em] text-sage-light"
+            />
             <p>
               <span className="mb-1 block font-heading text-xs font-semibold uppercase tracking-[0.2em] text-sage-light">
                 Sede legale

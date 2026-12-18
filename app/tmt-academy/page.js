@@ -40,13 +40,13 @@ export default function TmtAcademyPage() {
         </p>
       </PageHero>
 
-      <section className="bg-bone py-20 text-black lg:py-28" aria-labelledby="intro-title">
+      <section className="mimetico py-20 text-bone lg:py-28" aria-labelledby="intro-title">
         <div className="mx-auto grid max-w-7xl gap-10 px-4 lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-8">
           <div>
             <h2 id="intro-title" className="font-heading text-3xl font-bold uppercase leading-tight lg:text-5xl">
-              Non basta saper fare. <span className="text-olive">Bisogna saper pensare e decidere sotto pressione.</span>
+              Non basta saper fare. <span className="text-lichen">Bisogna saper pensare e decidere sotto pressione.</span>
             </h2>
-            <p className="mt-6 text-lg leading-relaxed text-[#2a2d2c]">
+            <p className="mt-6 text-lg leading-relaxed text-bone/85">
               TMT Academy è l’accademia di formazione dedicata allo sviluppo della mentalità tattica: un approccio nato
               nel mondo del combattimento e oggi applicabile a ogni ambito della sicurezza. Alle competenze tecniche
               affianchiamo in ogni corso un lavoro specifico sull’atteggiamento mentale, per formare persone più
@@ -122,13 +122,13 @@ export default function TmtAcademyPage() {
         </div>
       </section>
 
-      <section className="bg-bone py-20 text-black lg:py-28" aria-labelledby="campo-title">
+      <section className="mimetico py-20 text-bone lg:py-28" aria-labelledby="campo-title">
         <div className="mx-auto max-w-4xl px-4 lg:px-8">
-          <Eyebrow light>IL METODO</Eyebrow>
+          <Eyebrow>IL METODO</Eyebrow>
           <h2 id="campo-title" className="mt-3 font-heading text-4xl font-bold uppercase leading-none lg:text-6xl">
             Formazione sul campo
           </h2>
-          <p className="mt-6 text-lg leading-relaxed text-[#2a2d2c]">
+          <p className="mt-6 text-lg leading-relaxed text-bone/85">
             Crediamo che la conoscenza nasca dall’esperienza. Per questo i nostri docenti sono tutti professionisti con
             esperienza operativa e comprovata competenza. Con loro si impara ciò che funziona davvero, non solo la
             teoria.
@@ -137,7 +137,7 @@ export default function TmtAcademyPage() {
             <Button href="/contatti" variant="primary">
               PRENOTA IL TUO CORSO
             </Button>
-            <Button href="/formazione" variant="dark">
+            <Button href="/formazione" variant="sage">
               LA NOSTRA FORMAZIONE <ArrowRight className="h-4 w-4" />
             </Button>
           </div>

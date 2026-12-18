@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { ArrowUpRight } from "./Icons";
 
-// Griglia dei partner ("schieramento"): celle identiche e allineate, divise da linee sottili.
+// Griglia dei partner ("schieramento"): targhette chiare identiche e allineate sullo sfondo mimetico.
 // Al passaggio del mouse (o con il focus) quattro angoli da mirino si stringono sul partner.
 
 // Colonne per breakpoint: devono corrispondere alle classi grid-cols della lista qui sotto
@@ -21,7 +21,6 @@ function celleVuote(totale) {
   );
 }
 
-const LINEE = "border-b border-r border-sage/30";
 const CELLA = "relative flex h-full flex-col items-center px-2 pb-3 pt-5 sm:px-3 sm:pt-6";
 
 // La freccia resta attaccata all'ultima parola anche quando il nome va a capo
@@ -65,9 +64,9 @@ function Contenuto({ p }) {
 
 export default function PartnerGrid({ partner }) {
   return (
-    <ul className="grid grid-cols-3 border-l border-t border-sage/30 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-7">
+    <ul className="grid grid-cols-3 gap-2 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-7 lg:gap-3">
       {partner.map((p) => (
-        <li key={p.slug} className={LINEE}>
+        <li key={p.slug} className="cut-sm bg-bone">
           {p.href ? (
             <a
               href={p.href}
@@ -86,7 +85,7 @@ export default function PartnerGrid({ partner }) {
         </li>
       ))}
       {celleVuote(partner.length).map((visibilita, i) => (
-        <li key={`vuota-${i}`} aria-hidden="true" className={`tratteggio ${LINEE} ${visibilita}`} />
+        <li key={`vuota-${i}`} aria-hidden="true" className={`tratteggio cut-sm border border-bone/15 ${visibilita}`} />
       ))}
     </ul>
   );

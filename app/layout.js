@@ -46,7 +46,7 @@ const jsonLd = {
   url: siteUrl,
   logo: `${siteUrl}/logo-tmt.png`,
   email: contatti.email,
-  telephone: "+393386855746",
+  telephone: "+393518303381",
   address: {
     "@type": "PostalAddress",
     streetAddress: contatti.indirizzo,

@@ -2,21 +2,31 @@ import { Suspense } from "react";
 import PageHero from "@/components/PageHero";
 import ContactForm from "@/components/ContactForm";
 import Button from "@/components/Button";
-import { Chat, Mail, MapPin, Phone } from "@/components/Icons";
+import { Chat, Mail, MapPin } from "@/components/Icons";
 import { contatti, social } from "@/lib/contatti";
 import { SocialIcon, SocialLink } from "@/components/Social";
+
+function IconaWhatsApp({ className }) {
+  return <SocialIcon nome="WhatsApp" className={className} />;
+}
 
 export const metadata = {
   title: "Contatti",
   description:
-    "Contatta TMT Academy per informazioni su corsi, iscrizioni e collaborazioni. Sede legale: Via S. Marescotti 55, 01100 Viterbo · info@tmtacademy.it · +39 338 685 5746.",
+    "Contatta TMT Academy per informazioni su corsi, iscrizioni e collaborazioni. Sede legale: Via S. Marescotti 55, 01100 Viterbo · info@tmtacademy.it · WhatsApp +39 351 830 3381 (solo messaggi).",
   alternates: { canonical: "/contatti" },
   openGraph: { title: "Contatti | TMT Academy", url: "/contatti" },
 };
 
 const recapiti = [
   { icon: Mail, label: "Email", valore: contatti.email, href: `mailto:${contatti.email}` },
-  { icon: Phone, label: "Telefono", valore: contatti.telefono, href: contatti.telefonoHref },
+  {
+    icon: IconaWhatsApp,
+    label: "Solo messaggi WhatsApp",
+    valore: contatti.telefono,
+    href: contatti.whatsapp,
+    external: true,
+  },
   { icon: MapPin, label: "Sede legale", valore: contatti.indirizzoCompleto, href: contatti.mapsLink, external: true },
 ];
 

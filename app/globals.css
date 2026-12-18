@@ -127,9 +127,16 @@
   transform: scale(1.05);
 }
 
-/* Celle vuote in fondo alla griglia: tratteggio diagonale che chiude il rettangolo */
+/* Celle vuote in fondo alla griglia: tratteggio diagonale chiaro che chiude il rettangolo */
 .tratteggio {
-  background-image: repeating-linear-gradient(135deg, rgb(78 90 82 / 0.16) 0 1px, transparent 1px 10px);
+  background-image: repeating-linear-gradient(135deg, rgb(242 241 236 / 0.14) 0 1px, transparent 1px 10px);
+}
+
+/* Sfondo mimetico (woodland con i colori della palette), scurito per tenere leggibili i testi chiari */
+.mimetico {
+  background-color: var(--color-graphite);
+  background-image: linear-gradient(rgb(12 12 12 / 0.6), rgb(12 12 12 / 0.6)), url("/mimetico.svg");
+  background-size: auto, 480px 480px;
 }
 
 @media (prefers-reduced-motion: reduce) {

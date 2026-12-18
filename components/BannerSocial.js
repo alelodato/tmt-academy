@@ -1,5 +1,5 @@
 import { contatti, social } from "@/lib/contatti";
-import { SocialIcon, SocialLink } from "./Social";
+import { SocialIcon, SocialLink, WhatsAppNumero } from "./Social";
 
 // Banner della hero con email, telefono e profili social (sul modello di quello del vecchio sito).
 // Su mobile sta sotto il pulsante della hero; da lg è fissato in alto a destra sulla foto.
@@ -10,9 +10,11 @@ export default function BannerSocial({ className = "" }) {
         <a href={`mailto:${contatti.email}`} className="break-all hover:text-sage-light">
           {contatti.email}
         </a>
-        <a href={contatti.telefonoHref} className="hover:text-sage-light">
-          {contatti.telefono}
-        </a>
+        <WhatsAppNumero
+          notaSotto
+          className="hover:text-sage-light lg:flex-row-reverse lg:text-right"
+          notaClassName="font-body text-xs font-semibold uppercase tracking-[0.15em] text-lichen"
+        />
       </p>
       <ul aria-label="Social" className="mt-4 flex flex-wrap gap-2 lg:justify-end">
         {social.map((s) => (

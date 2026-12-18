@@ -17,7 +17,7 @@ export const metadata = {
 const blocchi = [
   {
     titolo: "Perché la formazione fa la differenza",
-    foto: { src: "/formazione-differenza.jpg", alt: "Esercitazione in acqua: squadra con giubbotti di salvataggio che traina un carico di zaini", posizione: "50% 45%" },
+    foto: { src: "/formazione-valore.jpg", alt: "Tiratrice con occhiali e cuffie protettive che mira con un fucile di precisione appoggiato su bipiede", posizione: "55% 45%" },
     testo: (
       <p>
         In un contesto operativo la tecnica da sola non basta. Quando la situazione si fa critica, a decidere l’esito
@@ -52,7 +52,7 @@ const blocchi = [
   },
   {
     titolo: "Un valore per tutto il settore",
-    foto: { src: "/formazione-valore.jpg", alt: "Tiratrice con occhiali e cuffie protettive che mira con un fucile di precisione appoggiato su bipiede", posizione: "55% 45%" },
+    foto: { src: "/formazione-differenza.jpg", alt: "Esercitazione in acqua: squadra con giubbotti di salvataggio che traina un carico di zaini", posizione: "50% 45%" },
     testo: (
       <p>
         Una formazione seria alza il livello di chi opera e di chi si prepara a farlo. Per questo crediamo che realtà
@@ -115,21 +115,21 @@ export default function FormazionePage() {
         </section>
       ))}
 
-      <section aria-labelledby="cta-title" className="bg-bone py-20 text-center text-black lg:py-28">
+      <section aria-labelledby="cta-title" className="mimetico py-20 text-center text-bone lg:py-28">
         <div className="mx-auto max-w-3xl px-4">
-          <Eyebrow light className="justify-center">
+          <Eyebrow className="justify-center">
             CONTATTI
           </Eyebrow>
           <h2 id="cta-title" className="mt-3 font-heading text-4xl font-bold uppercase leading-none lg:text-6xl">
             Entra in contatto
-            <span className="block text-olive">con l'accademia</span>
+            <span className="block text-lichen">con l'accademia</span>
           </h2>
-          <p className="mt-5 text-lg text-[#2a2d2c]">Per informazioni su corsi, iscrizioni e collaborazioni</p>
+          <p className="mt-5 text-lg text-bone/85">Per informazioni su corsi, iscrizioni e collaborazioni</p>
           <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
             <Button href="/contatti" variant="primary">
               PRENOTA IL TUO CORSO
             </Button>
-            <Button href={contatti.whatsapp} variant="dark" external>
+            <Button href={contatti.whatsapp} variant="sage" external>
               <Chat className="h-4 w-4" /> SCRIVICI SU WHATSAPP
               <span className="sr-only">(si apre in una nuova scheda)</span>
             </Button>
