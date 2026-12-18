@@ -43,7 +43,7 @@ function Contenuto({ p }) {
   const margine = `${((1 - (p.scala ?? 1)) / 2) * 100}%`;
   return (
     <>
-      {p.href && <span aria-hidden="true" className="mirino pointer-events-none absolute inset-2 text-olive" />}
+      <span aria-hidden="true" className="mirino pointer-events-none absolute inset-2 text-olive" />
       <span className="relative block aspect-square w-[64%]">
         <span className="absolute" style={{ inset: margine }}>
           <Image
@@ -78,7 +78,7 @@ export default function PartnerGrid({ partner }) {
               <Contenuto p={p} />
             </a>
           ) : (
-            <div className={CELLA}>
+            <div className={`partner-cella ${CELLA}`}>
               <Contenuto p={p} />
             </div>
           )}
