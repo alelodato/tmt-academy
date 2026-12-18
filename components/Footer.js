@@ -2,6 +2,7 @@ import Link from "next/link";
 import { cacheLife } from "next/cache";
 import Logo from "./Logo";
 import { contatti, federazione, navigazione, social } from "@/lib/contatti";
+import { SocialIcon, SocialLink } from "./Social";
 import { ArrowUpRight } from "./Icons";
 
 async function getAnno() {
@@ -81,12 +82,13 @@ export default async function Footer() {
           <ul className="mt-6 flex flex-wrap gap-2" aria-label="Social">
             {social.map((s) => (
               <li key={s.nome}>
-                <a
-                  href={s.href}
-                  className="cut-sm block bg-black px-3 py-1.5 font-heading text-xs font-semibold uppercase tracking-[0.12em] text-sage-light hover:bg-sage hover:text-bone"
+                <SocialLink
+                  s={s}
+                  className="cut-sm flex items-center gap-1.5 bg-black px-3 py-1.5 font-heading text-xs font-semibold uppercase tracking-[0.12em] text-sage-light hover:bg-sage hover:text-bone"
                 >
+                  <SocialIcon nome={s.nome} className="h-3.5 w-3.5" />
                   {s.nome}
-                </a>
+                </SocialLink>
               </li>
             ))}
           </ul>

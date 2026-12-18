@@ -6,6 +6,8 @@ import SettoreCard from "@/components/SettoreCard";
 import DocenteCard from "@/components/DocenteCard";
 import Photo from "@/components/Photo";
 import PartnerGrid from "@/components/PartnerGrid";
+import BannerSocial from "@/components/BannerSocial";
+import { SocialIcon, SocialLink } from "@/components/Social";
 import Image from "next/image";
 import { ArrowRight, Compass, Layers, Mail, MapPin, Phone, Shield, Target, Chat } from "@/components/Icons";
 import { settori } from "@/lib/settori";
@@ -44,7 +46,7 @@ export default function Home() {
       {/* 1. HERO */}
       <section
         aria-labelledby="hero-title"
-        className="relative flex min-h-[calc(100svh-84px)] items-center overflow-hidden bg-black"
+        className="relative flex min-h-[calc(100svh-84px)] flex-col justify-center overflow-hidden bg-black"
       >
         <Image
           src="/hero.jpg"
@@ -82,6 +84,9 @@ export default function Home() {
             PRENOTA IL TUO CORSO
           </Button>
         </div>
+
+        {/* Banner con email, telefono e social: sotto il pulsante su mobile, in basso a destra da lg */}
+        <BannerSocial className="relative mx-6 -mt-8 mb-16 sm:self-start lg:absolute lg:bottom-16 lg:right-16 lg:m-0" />
       </section>
 
       {/* 2. ESPLORA I SETTORI */}
@@ -363,12 +368,13 @@ export default function Home() {
           <ul className="mt-8 flex flex-wrap justify-center gap-2" aria-label="Social">
             {social.map((s) => (
               <li key={s.nome}>
-                <a
-                  href={s.href}
-                  className="cut-sm block bg-graphite px-4 py-2 font-heading text-sm font-semibold uppercase tracking-[0.12em] text-sage-light hover:bg-sage hover:text-bone"
+                <SocialLink
+                  s={s}
+                  className="cut-sm flex items-center gap-2 bg-graphite px-4 py-2 font-heading text-sm font-semibold uppercase tracking-[0.12em] text-sage-light hover:bg-sage hover:text-bone"
                 >
+                  <SocialIcon nome={s.nome} className="h-4 w-4" />
                   {s.nome}
-                </a>
+                </SocialLink>
               </li>
             ))}
           </ul>

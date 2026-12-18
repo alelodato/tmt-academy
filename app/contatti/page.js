@@ -4,6 +4,7 @@ import ContactForm from "@/components/ContactForm";
 import Button from "@/components/Button";
 import { Chat, Mail, MapPin, Phone } from "@/components/Icons";
 import { contatti, social } from "@/lib/contatti";
+import { SocialIcon, SocialLink } from "@/components/Social";
 
 export const metadata = {
   title: "Contatti",
@@ -59,12 +60,13 @@ export default function ContattiPage() {
             <ul className="mt-6 flex flex-wrap gap-2" aria-label="Social">
               {social.map((s) => (
                 <li key={s.nome}>
-                  <a
-                    href={s.href}
-                    className="cut-sm block bg-graphite px-4 py-2 font-heading text-sm font-semibold uppercase tracking-[0.12em] text-sage-light hover:bg-sage hover:text-bone"
+                  <SocialLink
+                    s={s}
+                    className="cut-sm flex items-center gap-2 bg-graphite px-4 py-2 font-heading text-sm font-semibold uppercase tracking-[0.12em] text-sage-light hover:bg-sage hover:text-bone"
                   >
+                    <SocialIcon nome={s.nome} className="h-4 w-4" />
                     {s.nome}
-                  </a>
+                  </SocialLink>
                 </li>
               ))}
             </ul>

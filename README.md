@@ -35,7 +35,7 @@ app/                 pagine (App Router)
   privacy/ cookie/   segnaposto per gli embed iubenda
   sitemap.js robots.js
 components/          Navbar, Footer, Button, Eyebrow, SectionHeading, SettoreCard,
-                     DocenteCard, PhotoPlaceholder, PageHero, PartnerGrid, ContactForm, Icons…
+                     DocenteCard, PhotoPlaceholder, PageHero, PartnerGrid, BannerSocial, Social, ContactForm, Icons…
 lib/                 settori.js, contatti.js, libri.js, partner.js (dati condivisi, navigazione, social)
 public/              immagini in root (hero.jpg, logo-tmt.png, partner-*.png, foto e copertine)
 docs/                testi del cliente ed elenco partner (.docx)
