@@ -115,7 +115,7 @@ export default function FormazionePage() {
         </section>
       ))}
 
-      <section aria-labelledby="cta-title" className="mimetico py-20 text-center text-bone lg:py-28">
+      <section aria-labelledby="cta-title" className="bg-militare py-20 text-center text-bone lg:py-28">
         <div className="mx-auto max-w-3xl px-4">
           <Eyebrow className="justify-center">
             CONTATTI

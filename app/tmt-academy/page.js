@@ -40,7 +40,7 @@ export default function TmtAcademyPage() {
         </p>
       </PageHero>
 
-      <section className="mimetico py-20 text-bone lg:py-28" aria-labelledby="intro-title">
+      <section className="bg-militare py-20 text-bone lg:py-28" aria-labelledby="intro-title">
         <div className="mx-auto grid max-w-7xl gap-10 px-4 lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-8">
           <div>
             <h2 id="intro-title" className="font-heading text-3xl font-bold uppercase leading-tight lg:text-5xl">
@@ -122,7 +122,7 @@ export default function TmtAcademyPage() {
         </div>
       </section>
 
-      <section className="mimetico py-20 text-bone lg:py-28" aria-labelledby="campo-title">
+      <section className="bg-militare py-20 text-bone lg:py-28" aria-labelledby="campo-title">
         <div className="mx-auto max-w-4xl px-4 lg:px-8">
           <Eyebrow>IL METODO</Eyebrow>
           <h2 id="campo-title" className="mt-3 font-heading text-4xl font-bold uppercase leading-none lg:text-6xl">

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { ArrowUpRight } from "./Icons";
 
-// Griglia dei partner ("schieramento"): targhette chiare identiche e allineate sullo sfondo mimetico.
+// Griglia dei partner ("schieramento"): targhette chiare identiche e allineate sullo sfondo grigio militare.
 // Al passaggio del mouse (o con il focus) quattro angoli da mirino si stringono sul partner.
 
 // Colonne per breakpoint: devono corrispondere alle classi grid-cols della lista qui sotto

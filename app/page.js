@@ -115,7 +115,7 @@ export default function Home() {
       </section>
 
       {/* 3. CHI SIAMO */}
-      <section aria-labelledby="chi-siamo-title" className="mimetico py-20 text-bone lg:py-28">
+      <section aria-labelledby="chi-siamo-title" className="bg-militare py-20 text-bone lg:py-28">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
             <Photo
@@ -185,7 +185,7 @@ export default function Home() {
       </section>
 
       {/* 5. IL METODO */}
-      <section aria-labelledby="metodo-title" className="mimetico py-20 text-bone lg:py-28">
+      <section aria-labelledby="metodo-title" className="bg-militare py-20 text-bone lg:py-28">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
           <div className="grid gap-8 lg:grid-cols-2 lg:gap-16">
             <SectionHeading eyebrow="IL METODO" id="metodo-title" title="Formazione sul campo" />
@@ -249,7 +249,7 @@ export default function Home() {
       </section>
 
       {/* 7. PARTNER */}
-      <section aria-labelledby="partner-title" className="mimetico py-20 text-bone lg:py-28">
+      <section aria-labelledby="partner-title" className="bg-militare py-20 text-bone lg:py-28">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
           <SectionHeading eyebrow="PARTNER" id="partner-title" title="I nostri partner" />
           <div className="mt-10 lg:mt-14">
