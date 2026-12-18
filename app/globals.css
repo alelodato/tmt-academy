@@ -78,57 +78,64 @@
   display: none;
 }
 
-/* Muro delle patch dei partner: pannello in velcro con trama a punti */
-.velcro {
-  background-color: var(--color-graphite);
-  background-image:
-    radial-gradient(rgb(147 160 150 / 0.16) 1px, transparent 1.5px),
-    radial-gradient(rgb(147 160 150 / 0.08) 1px, transparent 1.5px);
-  background-size: 6px 6px;
-  background-position: 0 0, 3px 3px;
+/* Griglia dei partner ("schieramento"): celle identiche divise da linee sottili */
+.partner-cella {
+  transition: background-color 0.25s ease;
 }
 
-/* Ogni patch è leggermente storta (--tilt impostato inline), come attaccata a mano */
-.patch {
-  transform: rotate(var(--tilt, 0deg));
-  transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1);
+.partner-cella:hover {
+  background-color: #e9e8e1;
 }
 
-/* L'ombra sta sul contenitore non ritagliato, così segue gli angoli smussati */
-.patch-body {
-  filter: drop-shadow(0 6px 8px rgb(0 0 0 / 0.5));
-  transition: filter 0.35s ease;
+/* Il focus resta dentro la cella, così non copre le linee della griglia */
+.partner-cella:focus-visible {
+  outline: 2px solid var(--color-olive);
+  outline-offset: -2px;
 }
 
-a.patch:hover,
-a.patch:focus-visible {
-  transform: rotate(0deg) translateY(-6px) scale(1.04);
+/* Quattro angoli da mirino che si stringono sul partner al passaggio del mouse o con il focus */
+.mirino {
+  --lato: 14px;
+  --spessore: 2px;
+  background:
+    linear-gradient(currentColor, currentColor) top left / var(--lato) var(--spessore),
+    linear-gradient(currentColor, currentColor) top left / var(--spessore) var(--lato),
+    linear-gradient(currentColor, currentColor) top right / var(--lato) var(--spessore),
+    linear-gradient(currentColor, currentColor) top right / var(--spessore) var(--lato),
+    linear-gradient(currentColor, currentColor) bottom left / var(--lato) var(--spessore),
+    linear-gradient(currentColor, currentColor) bottom left / var(--spessore) var(--lato),
+    linear-gradient(currentColor, currentColor) bottom right / var(--lato) var(--spessore),
+    linear-gradient(currentColor, currentColor) bottom right / var(--spessore) var(--lato);
+  background-repeat: no-repeat;
+  opacity: 0;
+  transform: scale(1.08);
+  transition: opacity 0.25s ease, transform 0.25s ease;
 }
 
-a.patch:hover .patch-body,
-a.patch:focus-visible .patch-body {
-  filter: drop-shadow(0 14px 16px rgb(0 0 0 / 0.6));
+.partner-cella:hover .mirino,
+.partner-cella:focus-visible .mirino {
+  opacity: 1;
+  transform: scale(1);
 }
 
-/* Con il mouse le patch sono "subdued" e tornano a colori al passaggio; su touch restano a colori */
-@media (hover: hover) and (pointer: fine) {
-  .patch-logo {
-    filter: grayscale(1) contrast(1.1);
-    opacity: 0.85;
-    transition: filter 0.35s ease, opacity 0.35s ease;
-  }
+.partner-logo {
+  transition: transform 0.25s ease;
+}
 
-  .patch:hover .patch-logo,
-  .patch:focus-visible .patch-logo {
-    filter: none;
-    opacity: 1;
-  }
+.partner-cella:hover .partner-logo,
+.partner-cella:focus-visible .partner-logo {
+  transform: scale(1.05);
+}
+
+/* Celle vuote in fondo alla griglia: tratteggio diagonale che chiude il rettangolo */
+.tratteggio {
+  background-image: repeating-linear-gradient(135deg, rgb(78 90 82 / 0.16) 0 1px, transparent 1px 10px);
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .patch,
-  .patch-body,
-  .patch-logo {
+  .partner-cella,
+  .mirino,
+  .partner-logo {
     transition: none;
   }
 }

@@ -5,7 +5,7 @@ import SectionHeading, { TextLink } from "@/components/SectionHeading";
 import SettoreCard from "@/components/SettoreCard";
 import DocenteCard from "@/components/DocenteCard";
 import Photo from "@/components/Photo";
-import PatchWall from "@/components/PatchWall";
+import PartnerGrid from "@/components/PartnerGrid";
 import Image from "next/image";
 import { ArrowRight, Compass, Layers, Mail, MapPin, Phone, Shield, Target, Chat } from "@/components/Icons";
 import { settori } from "@/lib/settori";
@@ -248,7 +248,7 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
           <SectionHeading eyebrow="PARTNER" id="partner-title" title="I nostri partner" light />
           <div className="mt-10 lg:mt-14">
-            <PatchWall partner={partner} />
+            <PartnerGrid partner={partner} />
           </div>
 
           {/* 8. FEDERAZIONE */}
