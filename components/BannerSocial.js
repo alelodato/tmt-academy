@@ -10,11 +10,7 @@ export default function BannerSocial({ className = "" }) {
         <a href={`mailto:${contatti.email}`} className="break-all hover:text-sage-light">
           {contatti.email}
         </a>
-        <WhatsAppNumero
-          notaSotto
-          className="hover:text-sage-light lg:flex-row-reverse lg:text-right"
-          notaClassName="font-body text-xs font-semibold uppercase tracking-[0.15em] text-lichen"
-        />
+        <WhatsAppNumero className="hover:text-sage-light lg:flex-row-reverse lg:text-right" />
       </p>
       <ul aria-label="Social" className="mt-4 flex flex-wrap gap-2 lg:justify-end">
         {social.map((s) => (

@@ -67,11 +67,7 @@ export default function MobileMenu() {
             <a href={`mailto:${contatti.email}`} className="block text-lg text-bone">
               {contatti.email}
             </a>
-            <WhatsAppNumero
-              notaSotto
-              className="mt-3"
-              notaClassName="font-heading text-xs font-semibold uppercase tracking-[0.15em] text-sage-light"
-            />
+            <WhatsAppNumero className="mt-3" />
           </div>
         </nav>
       )}

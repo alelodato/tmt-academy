@@ -80,12 +80,15 @@
 }
 
 /* Griglia dei partner ("schieramento"): celle identiche divise da linee sottili */
+/* Targhetta un po' scura a riposo, bianca al passaggio del mouse */
 .partner-cella {
+  background-color: #dddcd3;
   transition: background-color 0.25s ease;
 }
 
-.partner-cella:hover {
-  background-color: #e9e8e1;
+.partner-cella:hover,
+.partner-cella:focus-visible {
+  background-color: var(--color-bone);
 }
 
 /* Il focus resta dentro la cella, così non copre le linee della griglia */

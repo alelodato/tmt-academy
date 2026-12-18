@@ -1,4 +1,3 @@
-import Link from "next/link";
 import Button from "@/components/Button";
 import Eyebrow from "@/components/Eyebrow";
 import SectionHeading, { TextLink } from "@/components/SectionHeading";
@@ -89,31 +88,6 @@ export default function Home() {
 
         {/* Banner con email, telefono e social: sotto il pulsante su mobile, in basso a destra da lg */}
         <BannerSocial className="relative mx-6 -mt-8 mb-16 sm:self-start lg:absolute lg:bottom-16 lg:right-16 lg:m-0" />
-      </section>
-
-      {/* 2. ESPLORA I SETTORI */}
-      <section aria-labelledby="esplora-title" className="bg-graphite py-8">
-        <div className="mx-auto max-w-7xl lg:px-8">
-          <h2
-            id="esplora-title"
-            className="flex items-center gap-2 px-4 font-heading text-base font-semibold uppercase tracking-[0.25em] text-sage-light lg:px-0"
-          >
-            ESPLORA I SETTORI <ArrowRight className="h-4 w-4" />
-          </h2>
-          <ul className="no-scrollbar mt-5 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-1 lg:px-0">
-            {settori.map((s) => (
-              <li key={s.slug} className="snap-start">
-                <Link
-                  href={`/settori#${s.slug}`}
-                  className="cut-sm flex h-full w-44 flex-col justify-between gap-6 border-l-4 border-sage bg-black p-4 transition-colors hover:bg-olive lg:w-48"
-                >
-                  <span className="font-heading text-sm font-semibold tracking-[0.2em] text-lichen">{s.numero}</span>
-                  <span className="font-heading text-lg font-bold uppercase leading-tight text-bone">{s.nome}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
       </section>
 
       {/* 3. CHI SIAMO */}
@@ -354,7 +328,7 @@ export default function Home() {
             {contatti.email}
           </a>
           <div className="mt-6 flex flex-col items-center gap-3 text-stone lg:flex-row lg:justify-center lg:gap-8">
-            <WhatsAppNumero className="hover:text-bone" notaClassName="text-lichen" />
+            <WhatsAppNumero className="hover:text-bone" />
             <p className="inline-flex items-center gap-2">
               <MapPin className="h-5 w-5 shrink-0 text-sage-light" /> {contatti.citta}
             </p>

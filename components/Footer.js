@@ -68,10 +68,8 @@ export default async function Footer() {
               {contatti.email}
             </a>
             <WhatsAppNumero
-              notaSotto
               className="hover:text-bone"
               iconClassName="h-4 w-4"
-              notaClassName="font-heading text-xs font-semibold uppercase tracking-[0.15em] text-sage-light"
             />
             <p className="flex items-center gap-2">
               <MapPin className="h-4 w-4 shrink-0 text-sage-light" />

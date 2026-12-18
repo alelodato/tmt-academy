@@ -13,20 +13,14 @@ function IconaWhatsApp({ className }) {
 export const metadata = {
   title: "Contatti",
   description:
-    "Contatta TMT Academy per informazioni su corsi, iscrizioni e collaborazioni. Roma · info@tmtacademy.it · WhatsApp +39 351 830 3381 (solo messaggi).",
+    "Contatta TMT Academy per informazioni su corsi, iscrizioni e collaborazioni. Roma · info@tmtacademy.it · WhatsApp +39 351 830 3381.",
   alternates: { canonical: "/contatti" },
   openGraph: { title: "Contatti | TMT Academy", url: "/contatti" },
 };
 
 const recapiti = [
   { icon: Mail, label: "Email", valore: contatti.email, href: `mailto:${contatti.email}` },
-  {
-    icon: IconaWhatsApp,
-    label: "Solo messaggi WhatsApp",
-    valore: contatti.telefono,
-    href: contatti.whatsapp,
-    external: true,
-  },
+  { icon: IconaWhatsApp, valore: contatti.telefono, href: contatti.whatsapp, external: true },
   { icon: MapPin, valore: contatti.citta },
 ];
 

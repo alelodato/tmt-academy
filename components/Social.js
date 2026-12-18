@@ -36,7 +36,8 @@ export function SocialLink({ s, className, children }) {
 
 // Numero di telefono: il cliente vuole essere contattato solo con messaggi WhatsApp,
 // quindi il link apre la chat (non la chiamata) e la nota lo dice esplicitamente.
-export function WhatsAppNumero({ className = "", iconClassName = "h-5 w-5", notaClassName = "", notaSotto = false }) {
+// Numero di telefono con l'icona di WhatsApp: il cliente vuole essere contattato solo con messaggi WhatsApp
+export function WhatsAppNumero({ className = "", iconClassName = "h-5 w-5" }) {
   return (
     <a
       href={contatti.whatsapp}
@@ -45,10 +46,8 @@ export function WhatsAppNumero({ className = "", iconClassName = "h-5 w-5", nota
       className={`inline-flex items-center gap-2 ${className}`}
     >
       <SocialIcon nome="WhatsApp" className={`shrink-0 text-[#25d366] ${iconClassName}`} />
-      <span className={notaSotto ? "flex flex-col" : ""}>
-        {contatti.telefono}
-        <span className={notaSotto ? notaClassName : `ml-2 ${notaClassName}`}>Solo messaggi WhatsApp</span>
-      </span>
+      <span className="sr-only">WhatsApp </span>
+      {contatti.telefono}
       <span className="sr-only"> (si apre in una nuova scheda)</span>
     </a>
   );
