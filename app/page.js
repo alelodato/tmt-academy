@@ -2,7 +2,7 @@ import Button from "@/components/Button";
 import Eyebrow from "@/components/Eyebrow";
 import SectionHeading, { TextLink } from "@/components/SectionHeading";
 import SettoreCard from "@/components/SettoreCard";
-import CaroselloDocenti from "@/components/CaroselloDocenti";
+import DocenteCard from "@/components/DocenteCard";
 import Photo from "@/components/Photo";
 import PartnerGrid from "@/components/PartnerGrid";
 import BannerSocial from "@/components/BannerSocial";
@@ -214,7 +214,17 @@ export default function Home() {
           />
         </div>
         <div className="mx-auto max-w-7xl lg:px-8">
-          <CaroselloDocenti docenti={docentiConFoto} />
+          {/* Card della stessa misura della pagina Docenti: 2 per volta su mobile, 3 da sm, 4 da lg, scorrimento manuale */}
+          <ul className="no-scrollbar mt-10 flex snap-x snap-mandatory scroll-px-4 gap-3 overflow-x-auto px-4 pb-2 lg:scroll-px-0 lg:gap-6 lg:px-0">
+            {docentiConFoto.map((d) => (
+              <li
+                key={d.slug}
+                className="w-[calc((100%-0.75rem)/2)] shrink-0 snap-start sm:w-[calc((100%-1.5rem)/3)] lg:w-[calc((100%-4.5rem)/4)]"
+              >
+                <DocenteCard docente={d} />
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
