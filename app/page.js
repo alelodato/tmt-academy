@@ -2,7 +2,7 @@ import Button from "@/components/Button";
 import Eyebrow from "@/components/Eyebrow";
 import SectionHeading, { TextLink } from "@/components/SectionHeading";
 import SettoreCard from "@/components/SettoreCard";
-import DocenteCard from "@/components/DocenteCard";
+import CaroselloDocenti from "@/components/CaroselloDocenti";
 import Photo from "@/components/Photo";
 import PartnerGrid from "@/components/PartnerGrid";
 import BannerSocial from "@/components/BannerSocial";
@@ -214,13 +214,7 @@ export default function Home() {
           />
         </div>
         <div className="mx-auto max-w-7xl lg:px-8">
-          <ul className="no-scrollbar mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-2 lg:px-0">
-            {docentiConFoto.map((d) => (
-              <li key={d.slug} className="w-64 shrink-0 snap-start lg:w-72">
-                <DocenteCard docente={d} sizes="288px" />
-              </li>
-            ))}
-          </ul>
+          <CaroselloDocenti docenti={docentiConFoto} />
         </div>
       </section>
 
