@@ -301,7 +301,7 @@ export const contenuti = {
         arricchire e completare le competenze sviluppate nelle principali macro aree di riferimento.
       </P>
       <P>
-        Tra queste rientrano l’arrampicata sportiva, le attività in ambiente marittimo e l’impiego di repliche di armi
+        Tra queste rientrano l’arrampicata sportiva, le attività marittime e l’impiego di repliche di armi
         da softair, strumenti che consentono di sviluppare percorsi addestrativi dinamici, esperienziali e orientati
         all'applicazione pratica delle conoscenze acquisite.
       </P>

@@ -37,7 +37,7 @@ app/                 pagine (App Router)
 components/          Navbar, Footer, Button, Eyebrow, SectionHeading, SettoreCard,
                      DocenteCard, Photo, PageHero, PartnerGrid, BannerSocial, Social, ContactForm, Icons…
 lib/                 settori.js, contatti.js, libri.js, partner.js, docenti.js (dati condivisi, navigazione, social)
-public/              immagini in root (hero.jpg, logo-tmt.png, partner-*.png, foto e copertine)
+public/              immagini in root (hero.jpg, logo-tmt-academy.png, partner-*.png, foto e copertine)
 docs/                testi del cliente, elenco partner e docenti (.docx)
 next.config.js       config + array redirects per i 301 dal vecchio sito WordPress
 ```
