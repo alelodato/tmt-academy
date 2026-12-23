@@ -44,17 +44,21 @@ export default function ContactForm() {
       const res = await fetch(WEB3FORMS_URL, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
+        // Le chiavi diventano le etichette della mail, nello stesso ordine
         body: JSON.stringify({
           access_key: accessKey,
-          subject: `Nuova richiesta dal sito TMT Academy${settore ? ` · ${settore.nome}` : ""}`,
-          from_name: "Sito TMT Academy",
-          nome: data.nome,
-          email: data.email,
-          telefono: data.telefono,
-          settore: settore ? settore.nome : "Altro",
-          messaggio: data.messaggio,
-          privacy: "Accettata",
+          subject: `Richiesta informazioni${settore ? ` · ${settore.nome}` : ""} · ${data.nome}`,
+          from_name: "TMT Academy · Modulo contatti",
+          replyto: data.email,
           botcheck: data.botcheck || "",
+          "Nuova richiesta":
+            "Hai ricevuto una nuova richiesta dal modulo contatti del sito TMT Academy. Per rispondere basta rispondere a questa email.",
+          "Nome e cognome": data.nome,
+          Email: data.email,
+          Telefono: data.telefono || "Non indicato",
+          "Settore di interesse": settore ? settore.nome : "Altro",
+          Messaggio: data.messaggio,
+          Privacy: "Informativa letta, consenso al trattamento dei dati accettato",
         }),
       });
       const json = await res.json();
