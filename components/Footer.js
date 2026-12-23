@@ -101,7 +101,7 @@ export default async function Footer() {
               href="https://www.futureframes.it/"
               target="_blank"
               rel="noopener"
-              className="text-sage-light underline-offset-4 hover:text-bone hover:underline"
+              className="text-violet-300 underline-offset-4 hover:text-bone hover:underline"
             >
               Future Frames
               <span className="sr-only"> (si apre in una nuova scheda)</span>
