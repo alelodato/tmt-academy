@@ -257,11 +257,12 @@ export default function Home() {
                 TMT ACADEMY PROPONE
               </p>
               <h2 className="mt-3 font-heading text-3xl font-bold uppercase leading-none lg:text-5xl">
-                Federazione Italiana Tacticon
+                Federazione Italiana <span className="text-lichen">Tacticon</span>
               </h2>
               <p className="mt-5 max-w-2xl text-lg leading-relaxed">
-                Tra le attività proposte da TMT Academy c'è anche la Federazione Italiana Tacticon: scopri le gare e le
-                iniziative della federazione.
+                Tra le attività proposte da TMT Academy c'è anche la{" "}
+                <strong className="font-semibold text-lichen">Federazione Italiana Tacticon</strong>: scopri le gare e
+                le iniziative della federazione.
               </p>
               <Button href={federazione.href} variant="light" external className="mt-8">
                 SCOPRI LA FEDERAZIONE <ArrowRight className="h-4 w-4" />
