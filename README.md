@@ -32,7 +32,7 @@ app/                 pagine (App Router)
   docenti/           griglia docenti (dati in lib/docenti.js)
   formazione/        testo di docs/FORMAZIONE.docx
   contatti/          recapiti e form Web3Forms
-  privacy/ cookie/   segnaposto per gli embed iubenda
+  privacy/ cookie/   informative (dati del titolare in lib/contatti.js, oggetto titolare)
   sitemap.js robots.js
 components/          Navbar, Footer, Button, Eyebrow, SectionHeading, SettoreCard,
                      DocenteCard, Photo, PageHero, PartnerGrid, BannerSocial, Social, ContactForm, Icons…
