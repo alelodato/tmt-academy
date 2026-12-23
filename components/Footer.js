@@ -95,6 +95,18 @@ export default async function Footer() {
       <div className="border-t border-black">
         <div className="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-6 text-sm lg:flex-row lg:items-center lg:justify-between lg:px-8">
           <p>© {anno} TMT Academy · Tutti i diritti riservati</p>
+          <p>
+            Sito web realizzato da{" "}
+            <a
+              href="https://www.futureframes.it/"
+              target="_blank"
+              rel="noopener"
+              className="text-sage-light underline-offset-4 hover:text-bone hover:underline"
+            >
+              Future Frames
+              <span className="sr-only"> (si apre in una nuova scheda)</span>
+            </a>
+          </p>
           <ul className="flex gap-6">
             <li>
               <Link href="/privacy" className="hover:text-bone">
