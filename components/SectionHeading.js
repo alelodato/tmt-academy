@@ -13,7 +13,7 @@ export default function SectionHeading({
   className = "",
 }) {
   return (
-    <div className={`flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between ${className}`}>
+    <div data-rivela="su" className={`flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between ${className}`}>
       <div>
         {eyebrow && <Eyebrow light={light}>{eyebrow}</Eyebrow>}
         <Tag

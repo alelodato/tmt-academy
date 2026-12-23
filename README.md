@@ -42,6 +42,15 @@ docs/                testi del cliente, elenco partner e docenti (.docx)
 next.config.js       config + array redirects per i 301 dal vecchio sito WordPress
 ```
 
+## Animazioni
+
+Gestite da `components/AnimazioniScroll.js` (montato nel layout) e dalle regole in fondo a `app/globals.css`, senza librerie.
+- `data-rivela="su | sinistra | destra | zoom | tendina | tendina-destra"`: l'elemento compare quando entra nello schermo.
+- `data-rivela-gruppo="su"` su un elenco: i figli compaiono uno dopo l'altro (`data-passo` = intervallo in ms).
+- `.entrata` (con `--ritardo`) per gli ingressi al caricamento, `.avvicina` per la foto della hero, `.angolo` per gli angoli da mirino.
+- `components/Parallasse.js` (foto della pagina Formazione) e `components/TestoEspandibile.js` ("Leggi tutto" su mobile).
+Con "riduci movimento" attivo nel sistema tutto è subito visibile e fermo.
+
 ## Docenti
 
 I docenti sono in `lib/docenti.js`, nell'ordine di `docs/DOCENTI_foto.docx`, con nomi e discipline come scritti dal cliente.

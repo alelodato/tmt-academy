@@ -18,7 +18,7 @@ export default function DocentiPage() {
 
       <section aria-label="Elenco docenti" className="bg-graphite py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
-          <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 lg:gap-6">
+          <ul data-rivela-gruppo="su" data-passo="70" className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 lg:gap-6">
             {docenti.map((d) => (
               <li key={d.slug}>
                 <DocenteCard docente={d} className="bg-black" />

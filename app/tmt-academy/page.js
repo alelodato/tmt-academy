@@ -42,7 +42,7 @@ export default function TmtAcademyPage() {
 
       <section className="bg-militare py-20 text-bone lg:py-28" aria-labelledby="intro-title">
         <div className="mx-auto grid max-w-7xl gap-10 px-4 lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-8">
-          <div>
+          <div data-rivela-gruppo="su" data-passo="150">
             <h2 id="intro-title" className="font-heading text-3xl font-bold uppercase leading-tight lg:text-5xl">
               Non basta saper fare. <span className="text-lichen">Bisogna saper pensare e decidere sotto pressione.</span>
             </h2>
@@ -53,22 +53,26 @@ export default function TmtAcademyPage() {
               consapevoli, lucide e pronte ad affrontare situazioni critiche.
             </p>
           </div>
-          <Photo
-            src="/tmt-academy-tiro.jpg"
-            alt="Istruttore in esercitazione di tiro con la pistola verso i bersagli in un poligono all'aperto"
-            position="40% 50%"
-            className="aspect-[4/3] w-full"
-          />
+          <div data-rivela="tendina-destra">
+            <Photo
+              src="/tmt-academy-tiro.jpg"
+              alt="Istruttore in esercitazione di tiro con la pistola verso i bersagli in un poligono all'aperto"
+              position="40% 50%"
+              className="aspect-[4/3] w-full"
+            />
+          </div>
         </div>
       </section>
 
       <section className="bg-black py-20 lg:py-28" aria-labelledby="percorsi-title">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
-          <Eyebrow>SETTORI</Eyebrow>
-          <h2 id="percorsi-title" className="mt-3 font-heading text-4xl font-bold uppercase leading-none lg:text-6xl">
-            I nostri percorsi
-          </h2>
-          <ul className="mt-10 grid gap-3 lg:grid-cols-2 lg:gap-4">
+          <div data-rivela="su">
+            <Eyebrow>SETTORI</Eyebrow>
+            <h2 id="percorsi-title" className="mt-3 font-heading text-4xl font-bold uppercase leading-none lg:text-6xl">
+              I nostri percorsi
+            </h2>
+          </div>
+          <ul data-rivela-gruppo="su" data-passo="70" className="mt-10 grid gap-3 lg:grid-cols-2 lg:gap-4">
             {percorsi.map((p, i) => (
               <li key={p.slug}>
                 <Link
@@ -90,7 +94,12 @@ export default function TmtAcademyPage() {
             ))}
           </ul>
 
-          <ul className="mt-12 grid grid-cols-2 gap-3 lg:grid-cols-[2fr_1fr_1fr] lg:gap-4" aria-label="Foto dalle attività">
+          <ul
+            data-rivela-gruppo="tendina"
+            data-passo="150"
+            className="mt-12 grid grid-cols-2 gap-3 lg:grid-cols-[2fr_1fr_1fr] lg:gap-4"
+            aria-label="Foto dalle attività"
+          >
             <li className="col-span-2 lg:col-span-1">
               <Photo
                 src="/tmt-academy-self-defence.jpg"
@@ -123,7 +132,7 @@ export default function TmtAcademyPage() {
       </section>
 
       <section className="bg-militare py-20 text-bone lg:py-28" aria-labelledby="campo-title">
-        <div className="mx-auto max-w-4xl px-4 lg:px-8">
+        <div data-rivela-gruppo="su" className="mx-auto max-w-4xl px-4 lg:px-8">
           <Eyebrow>IL METODO</Eyebrow>
           <h2 id="campo-title" className="mt-3 font-heading text-4xl font-bold uppercase leading-none lg:text-6xl">
             Formazione sul campo

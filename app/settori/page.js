@@ -46,7 +46,7 @@ export default function SettoriPage() {
         >
           <div className="mx-auto grid max-w-7xl gap-8 px-4 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-x-16 lg:gap-y-0 lg:px-8">
             {/* Titolo: sempre visibile */}
-            <header className="lg:col-start-2 lg:row-start-1">
+            <header data-rivela-gruppo="su" className="lg:col-start-2 lg:row-start-1">
               <p className="font-heading text-6xl font-bold leading-none text-lichen lg:text-8xl">{s.numero}</p>
               <h2
                 id={`${s.slug}-title`}
@@ -61,7 +61,7 @@ export default function SettoriPage() {
 
             {/* Foto: sempre visibile, a sinistra da lg: */}
             <div className="lg:col-start-1 lg:row-span-2 lg:row-start-1">
-              <div className="lg:sticky lg:top-40">
+              <div data-rivela="tendina" className="lg:sticky lg:top-40">
                 <Photo
                   src={s.immagine}
                   alt={s.alt}
@@ -73,7 +73,7 @@ export default function SettoriPage() {
             </div>
 
             {/* Testo completo: si espande con la freccia */}
-            <div className="lg:col-start-2 lg:row-start-2 lg:pt-8">
+            <div data-rivela="su" className="lg:col-start-2 lg:row-start-2 lg:pt-8">
               <details className="group">
                 <summary
                   className="cut-sm inline-flex cursor-pointer list-none items-center gap-3 bg-sage px-5 py-3 font-heading text-base font-semibold uppercase tracking-[0.12em] text-bone transition-colors hover:bg-[#5c6a61] [&::-webkit-details-marker]:hidden"

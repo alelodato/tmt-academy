@@ -9,9 +9,9 @@ function iniziali(nome) {
 export default function DocenteCard({ docente, className = "", sizes = "(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw" }) {
   const { nome, discipline, foto } = docente;
   return (
-    <article className={`cut-md h-full bg-graphite ${className}`}>
+    <article className={`group cut-md h-full bg-graphite ${className}`}>
       {foto ? (
-        <Photo src={foto} alt={`Ritratto di ${nome}`} sizes={sizes} position="50% 25%" className="aspect-[4/5] w-full" />
+        <Photo src={foto} alt={`Ritratto di ${nome}`} sizes={sizes} position="50% 25%" zoom className="aspect-[4/5] w-full" />
       ) : (
         <div
           aria-hidden="true"

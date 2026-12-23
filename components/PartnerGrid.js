@@ -64,7 +64,7 @@ function Contenuto({ p }) {
 
 export default function PartnerGrid({ partner }) {
   return (
-    <ul className="grid grid-cols-3 gap-2 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-7 lg:gap-3">
+    <ul data-rivela-gruppo="zoom" data-passo="35" className="grid grid-cols-3 gap-2 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-7 lg:gap-3">
       {partner.map((p) => (
         <li key={p.slug} className="cut-sm">
           {p.href ? (

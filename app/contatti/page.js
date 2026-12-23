@@ -33,8 +33,8 @@ export default function ContattiPage() {
 
       <section aria-label="Recapiti e modulo di contatto" className="bg-black pb-20 lg:pb-28">
         <div className="mx-auto grid max-w-7xl gap-10 px-4 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16 lg:px-8">
-          <div>
-            <ul className="space-y-3">
+          <div data-rivela="su">
+            <ul data-rivela-gruppo="sinistra" data-passo="100" className="space-y-3">
               {recapiti.map(({ icon: Icon, label, valore, href, external }) => {
                 const contenuto = (
                   <>
@@ -89,7 +89,7 @@ export default function ContattiPage() {
             </ul>
           </div>
 
-          <div id="modulo">
+          <div id="modulo" data-rivela="su" style={{ "--ritardo": "150ms" }}>
             <Suspense fallback={<div className="cut-lg h-[640px] bg-graphite" aria-hidden="true" />}>
               <ContactForm />
             </Suspense>

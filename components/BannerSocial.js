@@ -3,9 +3,9 @@ import { SocialIcon, SocialLink, WhatsAppNumero } from "./Social";
 
 // Banner della hero con email, telefono e profili social (sul modello di quello del vecchio sito).
 // Su mobile sta sotto il pulsante della hero; da lg è fissato in alto a destra sulla foto.
-export default function BannerSocial({ className = "" }) {
+export default function BannerSocial({ className = "", style }) {
   return (
-    <div className={`cut-md bg-black/85 p-5 backdrop-blur-sm lg:p-6 ${className}`}>
+    <div style={style} className={`cut-md bg-black/85 p-5 backdrop-blur-sm lg:p-6 ${className}`}>
       <p className="flex flex-col gap-1 font-heading text-xl font-medium tracking-[0.04em] text-bone lg:items-end lg:text-2xl">
         <a href={`mailto:${contatti.email}`} className="break-all hover:text-sage-light">
           {contatti.email}

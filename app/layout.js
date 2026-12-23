@@ -1,6 +1,7 @@
 import { Barlow, Saira_Condensed } from "next/font/google";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import AnimazioniScroll from "@/components/AnimazioniScroll";
 import { contatti, siteUrl } from "@/lib/contatti";
 import "./globals.css";
 
@@ -74,6 +75,7 @@ export default function RootLayout({ children }) {
           {children}
         </main>
         <Footer />
+        <AnimazioniScroll />
       </body>
     </html>
   );

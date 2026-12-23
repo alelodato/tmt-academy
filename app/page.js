@@ -38,7 +38,12 @@ const metodo = [
 const docentiConFoto = docenti.filter((d) => d.foto);
 
 function CornerL({ className }) {
-  return <span aria-hidden="true" className={`pointer-events-none absolute h-10 w-10 border-lichen lg:h-16 lg:w-16 ${className}`} />;
+  return (
+    <span
+      aria-hidden="true"
+      className={`angolo pointer-events-none absolute h-10 w-10 border-lichen lg:h-16 lg:w-16 ${className}`}
+    />
+  );
 }
 
 export default function Home() {
@@ -55,7 +60,7 @@ export default function Home() {
           fill
           priority
           sizes="100vw"
-          className="object-cover"
+          className="avvicina object-cover"
           style={{ objectPosition: "60% 50%" }}
         />
         <div aria-hidden="true" className="absolute inset-0 bg-black/60" />
@@ -65,42 +70,47 @@ export default function Home() {
         <CornerL className="bottom-4 right-4 border-b-2 border-r-2 lg:bottom-8 lg:right-8" />
 
         <div className="relative mx-auto w-full max-w-7xl px-6 py-20 lg:px-16">
-          <p className="cut-sm inline-block bg-sage px-4 py-1.5 font-heading text-sm font-bold uppercase tracking-[0.25em] text-bone">
+          <p style={{ "--ritardo": "100ms" }} className="entrata cut-sm inline-block bg-sage px-4 py-1.5 font-heading text-sm font-bold uppercase tracking-[0.25em] text-bone">
             TMT ACADEMY
           </p>
           <h1
             id="hero-title"
-            className="mt-6 max-w-4xl font-heading text-4xl font-bold uppercase leading-[0.95] text-bone sm:text-5xl lg:text-7xl"
+            style={{ "--ritardo": "250ms" }}
+            className="entrata mt-6 max-w-4xl font-heading text-4xl font-bold uppercase leading-[0.95] text-bone sm:text-5xl lg:text-7xl"
           >
             Formazione Professionale nell'ambito della sicurezza{" "}
             <span className="text-lichen">con esperti del settore</span>
           </h1>
-          <p className="mt-6 font-heading text-xl font-semibold uppercase tracking-[0.2em] text-lichen lg:text-2xl">
+          <p style={{ "--ritardo": "450ms" }} className="entrata mt-6 font-heading text-xl font-semibold uppercase tracking-[0.2em] text-lichen lg:text-2xl">
             Your training is our mission
           </p>
-          <p className="mt-2 font-heading text-base font-light uppercase tracking-[0.15em] text-stone lg:text-lg">
+          <p style={{ "--ritardo": "550ms" }} className="entrata mt-2 font-heading text-base font-light uppercase tracking-[0.15em] text-stone lg:text-lg">
             Tactical Mindset Training Academy
           </p>
-          <Button href="/contatti" variant="primary" className="mt-10">
-            PRENOTA IL TUO CORSO
-          </Button>
+          <div style={{ "--ritardo": "700ms" }} className="entrata mt-10">
+            <Button href="/contatti" variant="primary">
+              PRENOTA IL TUO CORSO
+            </Button>
+          </div>
         </div>
 
         {/* Banner con email, telefono e social: sotto il pulsante su mobile, in basso a destra da lg */}
-        <BannerSocial className="relative mx-6 -mt-8 mb-16 sm:self-start lg:absolute lg:bottom-16 lg:right-16 lg:m-0" />
+        <BannerSocial style={{ "--ritardo": "900ms" }} className="entrata relative mx-6 -mt-8 mb-16 sm:self-start lg:absolute lg:bottom-16 lg:right-16 lg:m-0" />
       </section>
 
       {/* 3. CHI SIAMO */}
       <section aria-labelledby="chi-siamo-title" className="bg-militare py-20 text-bone lg:py-28">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
-            <Photo
-              src="/home-chi-siamo.jpg"
-              alt="Lezione sul combat mindset in aula: il docente illustra le slide a una platea di operatori in uniforme"
-              position="60% 40%"
-              className="aspect-[4/3] w-full"
-            />
-            <div>
+            <div data-rivela="tendina">
+              <Photo
+                src="/home-chi-siamo.jpg"
+                alt="Lezione sul combat mindset in aula: il docente illustra le slide a una platea di operatori in uniforme"
+                position="60% 40%"
+                className="aspect-[4/3] w-full"
+              />
+            </div>
+            <div data-rivela-gruppo="su">
               <Eyebrow>CHI SIAMO</Eyebrow>
               <h2
                 id="chi-siamo-title"
@@ -124,11 +134,11 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="cut-lg mt-14 bg-black p-8 text-bone lg:mt-20 lg:p-12">
+          <div data-rivela="su" className="cut-lg mt-14 bg-black p-8 text-bone lg:mt-20 lg:p-12">
             <h3 className="font-heading text-2xl font-bold uppercase tracking-[0.05em] text-sage-light lg:text-3xl">
               A chi ci rivolgiamo
             </h3>
-            <ul className="mt-8 grid gap-6 lg:grid-cols-3">
+            <ul data-rivela-gruppo="su" data-passo="120" className="mt-8 grid gap-6 lg:grid-cols-3">
               {destinatari.map(({ icon: Icon, testo }) => (
                 <li key={testo} className="flex items-start gap-4">
                   <span className="cut-sm flex h-12 w-12 shrink-0 items-center justify-center bg-sage text-bone">
@@ -150,7 +160,7 @@ export default function Home() {
             id="settori-title" title="I nostri percorsi"
             link={{ href: "/settori", label: "TUTTI" }}
           />
-          <ul className="mt-10 grid gap-3 lg:grid-cols-2 lg:gap-4">
+          <ul data-rivela-gruppo="su" data-passo="70" className="mt-10 grid gap-3 lg:grid-cols-2 lg:gap-4">
             {settori.map((s) => (
               <li key={s.slug}>
                 <SettoreCard settore={s} />
@@ -165,29 +175,33 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
           <div className="grid gap-8 lg:grid-cols-2 lg:gap-16">
             <SectionHeading eyebrow="IL METODO" id="metodo-title" title="Formazione sul campo" />
-            <p className="text-lg leading-relaxed text-bone/85 lg:pt-10">
+            <p data-rivela="su" className="text-lg leading-relaxed text-bone/85 lg:pt-10">
               Crediamo che la conoscenza nasca dall’esperienza. Per questo i nostri docenti sono tutti professionisti con
               esperienza operativa e comprovata competenza. Con loro si impara ciò che funziona davvero, non solo la
               teoria.
             </p>
           </div>
-          <div className="mt-12 grid grid-cols-2 gap-4">
-            <Photo
-              src="/home-metodo-tiro.jpg"
-              alt="Corsista in assetto tattico durante un'esercitazione di tiro con carabina"
-              position="50% 30%"
-              sizes="(min-width: 1024px) 40vw, 50vw"
-              className="aspect-[4/5] w-full lg:aspect-[4/3]"
-            />
-            <Photo
-              src="/home-metodo-workout.jpg"
-              alt="Allenamento funzionale con kettlebell in palestra"
-              position="50% 35%"
-              sizes="(min-width: 1024px) 40vw, 50vw"
-              className="aspect-[4/5] w-full lg:aspect-[4/3]"
-            />
+          <div data-rivela-gruppo="tendina" data-passo="150" className="mt-12 grid grid-cols-2 gap-4">
+            <div>
+              <Photo
+                src="/home-metodo-tiro.jpg"
+                alt="Corsista in assetto tattico durante un'esercitazione di tiro con carabina"
+                position="50% 30%"
+                sizes="(min-width: 1024px) 40vw, 50vw"
+                className="aspect-[4/5] w-full lg:aspect-[4/3]"
+              />
+            </div>
+            <div>
+              <Photo
+                src="/home-metodo-workout.jpg"
+                alt="Allenamento funzionale con kettlebell in palestra"
+                position="50% 35%"
+                sizes="(min-width: 1024px) 40vw, 50vw"
+                className="aspect-[4/5] w-full lg:aspect-[4/3]"
+              />
+            </div>
           </div>
-          <ul className="mt-4 grid gap-4 lg:grid-cols-3">
+          <ul data-rivela-gruppo="su" data-passo="120" className="mt-4 grid gap-4 lg:grid-cols-3">
             {metodo.map(({ titolo, testo, icon: Icon }) => (
               <li key={titolo} className="cut-md bg-black p-8 text-bone">
                 <Icon className="h-8 w-8 text-sage-light" />
@@ -215,7 +229,7 @@ export default function Home() {
         </div>
         <div className="mx-auto max-w-7xl lg:px-8">
           {/* Card della stessa misura della pagina Docenti: 2 per volta su mobile, 3 da sm, 4 da lg, scorrimento manuale */}
-          <ul className="no-scrollbar mt-10 flex snap-x snap-mandatory scroll-px-4 gap-3 overflow-x-auto px-4 pb-2 lg:scroll-px-0 lg:gap-6 lg:px-0">
+          <ul data-rivela-gruppo="su" data-passo="80" className="no-scrollbar mt-10 flex snap-x snap-mandatory scroll-px-4 gap-3 overflow-x-auto px-4 pb-2 lg:scroll-px-0 lg:gap-6 lg:px-0">
             {docentiConFoto.map((d) => (
               <li
                 key={d.slug}
@@ -237,7 +251,7 @@ export default function Home() {
           </div>
 
           {/* 8. FEDERAZIONE */}
-          <div className="cut-lg mt-16 grid gap-8 bg-olive p-8 text-bone lg:mt-24 lg:grid-cols-[1fr_auto] lg:items-center lg:p-14">
+          <div data-rivela="zoom" className="cut-lg mt-16 grid gap-8 bg-olive p-8 text-bone lg:mt-24 lg:grid-cols-[1fr_auto] lg:items-center lg:p-14">
             <div>
               <p className="font-heading text-sm font-semibold uppercase tracking-[0.25em] text-lichen">
                 TMT ACADEMY PROPONE
@@ -272,12 +286,12 @@ export default function Home() {
           </div>
 
           {/* 9. LIBRI */}
-          <div className="mt-16 lg:mt-24">
+          <div data-rivela="su" className="mt-16 lg:mt-24">
             <Eyebrow>COLLANA TMT ACADEMY</Eyebrow>
             <h2 className="mt-3 font-heading text-3xl font-bold uppercase leading-none lg:text-5xl">
               Acquista i libri della collana TMT Academy!
             </h2>
-            <ul className="mt-10 grid gap-6 lg:grid-cols-2 lg:gap-8">
+            <ul data-rivela-gruppo="su" data-passo="150" className="mt-10 grid gap-6 lg:grid-cols-2 lg:gap-8">
               {libri.map((libro) => (
                 <li key={libro.slug} className="cut-lg flex flex-col gap-5 bg-black/80 p-5 text-bone sm:flex-row lg:gap-7 lg:p-7">
                   <div className="relative aspect-[900/1277] w-40 shrink-0 self-start shadow-lg sm:w-36 lg:w-44">
@@ -317,7 +331,7 @@ export default function Home() {
 
       {/* 10. CONTATTI */}
       <section aria-labelledby="contatti-title" className="bg-black py-20 text-center lg:py-28">
-        <div className="mx-auto max-w-4xl px-4 lg:px-8">
+        <div data-rivela-gruppo="su" className="mx-auto max-w-4xl px-4 lg:px-8">
           <Eyebrow className="justify-center">CONTATTI</Eyebrow>
           <h2 id="contatti-title" className="mt-3 font-heading text-4xl font-bold uppercase leading-none lg:text-6xl">
             Entra in contatto

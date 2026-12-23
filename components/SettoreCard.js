@@ -15,6 +15,7 @@ export default function SettoreCard({ settore }) {
           alt=""
           position={settore.posizione}
           sizes="128px"
+          zoom
           className="h-20 w-24 shrink-0 lg:h-24 lg:w-32"
         />
         <div className="min-w-0 flex-1">
