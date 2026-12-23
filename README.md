@@ -17,7 +17,7 @@ npm run lint
 
 | Variabile | Descrizione |
 | --- | --- |
-| `NEXT_PUBLIC_WEB3FORMS_KEY` | Access key di [Web3Forms](https://web3forms.com) per il form di `/contatti` |
+| `NEXT_PUBLIC_WEB3FORMS_KEY` | Facoltativa: access key di [Web3Forms](https://web3forms.com) per il form di `/contatti`. Senza, si usa quella già nel codice (account di info@tmtacademy.it) |
 | `NEXT_PUBLIC_SITE_URL` | URL pubblico del sito (sitemap, robots, Open Graph). Default `https://www.tmt-academy.com` |
 
 ## Struttura

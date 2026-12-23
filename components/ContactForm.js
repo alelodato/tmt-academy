@@ -6,6 +6,9 @@ import { useSearchParams } from "next/navigation";
 import { settori } from "@/lib/settori";
 
 const WEB3FORMS_URL = "https://api.web3forms.com/submit";
+// Access key del form "Contatti sito TMT Academy" (account Web3Forms di info@tmtacademy.it).
+// È una chiave pubblica, pensata per stare nel codice del browser; la variabile d'ambiente, se presente, ha la precedenza.
+const WEB3FORMS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_KEY || "f8609962-09a8-462e-a2ae-51153107592f";
 
 const inputClass =
   "mt-2 w-full border-0 border-b-2 border-stone/40 bg-black px-4 py-3 text-bone placeholder:text-stone/60 focus:border-sage-light focus:outline-none focus-visible:outline-2 focus-visible:outline-sage-light";
@@ -23,7 +26,7 @@ export default function ContactForm() {
   async function onSubmit(e) {
     e.preventDefault();
     const form = e.currentTarget;
-    const accessKey = process.env.NEXT_PUBLIC_WEB3FORMS_KEY;
+    const accessKey = WEB3FORMS_KEY;
 
     if (!accessKey) {
       setStatus("error");
