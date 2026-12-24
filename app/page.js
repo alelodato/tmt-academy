@@ -267,13 +267,13 @@ export default function Home() {
           </div>
 
           {/* 8. FEDERAZIONE */}
-          <div data-rivela="zoom" className="cut-lg mt-16 grid gap-8 bg-[#8f9a72] p-8 text-black lg:mt-24 lg:grid-cols-[1fr_auto] lg:items-center lg:p-14">
+          <div data-rivela="zoom" className="cut-lg mt-16 grid gap-8 bg-[#808b65] p-8 text-black lg:mt-24 lg:grid-cols-[1fr_auto] lg:items-center lg:p-14">
             <div>
               <p className="font-heading text-sm font-semibold uppercase tracking-[0.25em] text-black/75">
                 TMT ACADEMY PROPONE
               </p>
               <h2 className="mt-3 font-heading text-3xl font-bold uppercase leading-none lg:text-5xl">
-                Federazione Italiana <span className="text-olive">Tacticon</span>
+                Federazione Italiana <span className="text-[#1f3319]">Tacticon</span>
               </h2>
               <p className="mt-5 max-w-2xl text-lg leading-relaxed">
                 Tra le attività proposte da TMT Academy c'è anche la{" "}
