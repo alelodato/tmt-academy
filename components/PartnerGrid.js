@@ -21,8 +21,8 @@ function celleVuote(totale) {
   );
 }
 
-// Su mobile margini ridotti e logo più grande, così la targhetta non sovrasta il logo
-const CELLA = "relative flex h-full flex-col items-center px-1.5 pb-2 pt-3 sm:px-3 sm:pb-3 sm:pt-6";
+// Margini ridotti e logo grande, così la targhetta non sovrasta il logo
+const CELLA = "relative flex h-full flex-col items-center px-1.5 pb-2 pt-3 sm:px-2 sm:pb-2.5 sm:pt-4";
 
 // La freccia resta attaccata all'ultima parola anche quando il nome va a capo
 function NomeConFreccia({ nome }) {
@@ -45,18 +45,18 @@ function Contenuto({ p }) {
   return (
     <>
       <span aria-hidden="true" className="mirino pointer-events-none absolute inset-2 text-olive" />
-      <span className="relative block aspect-square w-[82%] sm:w-[64%]">
+      <span className="relative block aspect-square w-[82%] sm:w-[76%]">
         <span className="absolute" style={{ inset: margine }}>
           <Image
             src={p.logo}
             alt={p.href ? "" : `Logo ${p.nomeCompleto}`}
             fill
-            sizes="(min-width: 1024px) 120px, (min-width: 768px) 14vw, (min-width: 640px) 17vw, 28vw"
+            sizes="(min-width: 1024px) 140px, (min-width: 768px) 16vw, (min-width: 640px) 20vw, 28vw"
             className="partner-logo object-contain"
           />
         </span>
       </span>
-      <span className="mt-1.5 block min-h-[2.6em] text-center sm:mt-3 font-heading text-[10px] font-semibold uppercase leading-[1.3] tracking-[0.12em] text-black sm:text-[11px] lg:text-xs">
+      <span className="mt-1.5 block min-h-[2.6em] text-center sm:mt-2 font-heading text-[10px] font-semibold uppercase leading-[1.3] tracking-[0.12em] text-black sm:text-[11px] lg:text-xs">
         {p.href ? <NomeConFreccia nome={p.nome} /> : p.nome}
       </span>
     </>

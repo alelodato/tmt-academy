@@ -181,26 +181,41 @@ export default function Home() {
               teoria.
             </p>
           </div>
-          <div data-rivela-gruppo="tendina" data-passo="150" className="mt-12 grid grid-cols-2 gap-4">
-            <div>
-              <Photo
-                src="/home-metodo-tiro.jpg"
-                alt="Corsista in assetto tattico durante un'esercitazione di tiro con carabina"
-                position="50% 30%"
-                sizes="(min-width: 1024px) 40vw, 50vw"
-                className="aspect-[4/5] w-full lg:aspect-[4/3]"
-              />
-            </div>
-            <div>
+          {/* Tre foto come nella pagina TMT Academy: una larga e due strette */}
+          <ul
+            data-rivela-gruppo="tendina"
+            data-passo="150"
+            className="mt-12 grid grid-cols-2 gap-3 lg:grid-cols-[2fr_1fr_1fr] lg:gap-4"
+            aria-label="Foto dalla formazione sul campo"
+          >
+            <li className="col-span-2 lg:col-span-1">
               <Photo
                 src="/home-metodo-workout.jpg"
                 alt="Allenamento funzionale con kettlebell in palestra"
                 position="50% 35%"
-                sizes="(min-width: 1024px) 40vw, 50vw"
-                className="aspect-[4/5] w-full lg:aspect-[4/3]"
+                sizes="(min-width: 1024px) 50vw, 100vw"
+                className="aspect-[16/9] w-full lg:aspect-auto lg:h-full lg:min-h-80"
               />
-            </div>
-          </div>
+            </li>
+            <li>
+              <Photo
+                src="/home-metodo-tiro.jpg"
+                alt="Corsista in assetto tattico durante un'esercitazione di tiro con carabina"
+                position="50% 30%"
+                sizes="(min-width: 1024px) 25vw, 50vw"
+                className="aspect-[3/4] w-full lg:aspect-[3/5]"
+              />
+            </li>
+            <li>
+              <Photo
+                src="/home-metodo-difesa.jpg"
+                alt="Istruttore di Kalasag Protection System che esegue una tecnica di difesa personale su un militare durante un corso"
+                position="45% 40%"
+                sizes="(min-width: 1024px) 25vw, 50vw"
+                className="aspect-[3/4] w-full lg:aspect-[3/5]"
+              />
+            </li>
+          </ul>
           <ul data-rivela-gruppo="su" data-passo="120" className="mt-4 grid gap-4 lg:grid-cols-3">
             {metodo.map(({ titolo, testo, icon: Icon }) => (
               <li key={titolo} className="cut-md bg-black p-8 text-bone">
@@ -251,20 +266,20 @@ export default function Home() {
           </div>
 
           {/* 8. FEDERAZIONE */}
-          <div data-rivela="zoom" className="cut-lg mt-16 grid gap-8 bg-olive p-8 text-bone lg:mt-24 lg:grid-cols-[1fr_auto] lg:items-center lg:p-14">
+          <div data-rivela="zoom" className="cut-lg mt-16 grid gap-8 bg-lichen p-8 text-black lg:mt-24 lg:grid-cols-[1fr_auto] lg:items-center lg:p-14">
             <div>
-              <p className="font-heading text-sm font-semibold uppercase tracking-[0.25em] text-lichen">
+              <p className="font-heading text-sm font-semibold uppercase tracking-[0.25em] text-olive">
                 TMT ACADEMY PROPONE
               </p>
               <h2 className="mt-3 font-heading text-3xl font-bold uppercase leading-none lg:text-5xl">
-                Federazione Italiana <span className="text-lichen">Tacticon</span>
+                Federazione Italiana <span className="text-olive">Tacticon</span>
               </h2>
               <p className="mt-5 max-w-2xl text-lg leading-relaxed">
                 Tra le attività proposte da TMT Academy c'è anche la{" "}
-                <strong className="font-semibold text-lichen">Federazione Italiana Tacticon</strong>: scopri le gare e
+                <strong className="font-semibold">Federazione Italiana Tacticon</strong>: scopri le gare e
                 le iniziative della federazione.
               </p>
-              <Button href={federazione.href} variant="light" external className="mt-8">
+              <Button href={federazione.href} variant="dark" external className="mt-8">
                 SCOPRI LA FEDERAZIONE <ArrowRight className="h-4 w-4" />
                 <span className="sr-only">(si apre in una nuova scheda)</span>
               </Button>
