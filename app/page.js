@@ -190,11 +190,11 @@ export default function Home() {
           >
             <li className="col-span-2 lg:col-span-1">
               <Photo
-                src="/home-metodo-workout.jpg"
-                alt="Allenamento funzionale con kettlebell in palestra"
-                position="50% 35%"
+                src="/home-metodo-difesa.jpg"
+                alt="Istruttore di Kalasag Protection System che esegue una tecnica di difesa personale su un militare durante un corso"
+                position="50% 30%"
                 sizes="(min-width: 1024px) 50vw, 100vw"
-                className="aspect-[16/9] w-full lg:aspect-auto lg:h-full lg:min-h-80"
+                className="aspect-[4/3] w-full lg:aspect-auto lg:h-full lg:min-h-80"
               />
             </li>
             <li>
@@ -207,10 +207,11 @@ export default function Home() {
               />
             </li>
             <li>
+              {/* Foto ritagliata: il braccio teso senza kettlebell resta fuori */}
               <Photo
-                src="/home-metodo-difesa.jpg"
-                alt="Istruttore di Kalasag Protection System che esegue una tecnica di difesa personale su un militare durante un corso"
-                position="45% 40%"
+                src="/home-metodo-kettlebell.jpg"
+                alt="Allenamento funzionale con kettlebell in palestra"
+                position="50% 40%"
                 sizes="(min-width: 1024px) 25vw, 50vw"
                 className="aspect-[3/4] w-full lg:aspect-[3/5]"
               />
