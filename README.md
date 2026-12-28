@@ -48,7 +48,7 @@ Gestite da `components/AnimazioniScroll.js` (montato nel layout) e dalle regole 
 - `data-rivela="su | sinistra | destra | zoom | tendina | tendina-destra"`: l'elemento compare quando entra nello schermo.
 - `data-rivela-gruppo="su"` su un elenco: i figli compaiono uno dopo l'altro (`data-passo` = intervallo in ms).
 - `.entrata` (con `--ritardo`) per gli ingressi al caricamento, `.avvicina` per la foto della hero, `.angolo` per gli angoli da mirino.
-- `components/Parallasse.js` (foto della pagina Formazione) e `components/TestoEspandibile.js` ("Leggi tutto" su mobile).
+- `components/Parallasse.js` (parallasse su tutte le foto: hero, Formazione e ogni `Photo`; loghi e copertine esclusi) e `components/TestoEspandibile.js` ("Leggi tutto" su mobile).
 Con "riduci movimento" attivo nel sistema tutto è subito visibile e fermo.
 
 ## Docenti

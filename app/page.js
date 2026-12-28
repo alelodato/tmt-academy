@@ -4,6 +4,7 @@ import SectionHeading, { TextLink } from "@/components/SectionHeading";
 import SettoreCard from "@/components/SettoreCard";
 import DocenteCard from "@/components/DocenteCard";
 import Photo from "@/components/Photo";
+import Parallasse from "@/components/Parallasse";
 import PartnerGrid from "@/components/PartnerGrid";
 import BannerSocial from "@/components/BannerSocial";
 import { SocialIcon, SocialLink, WhatsAppNumero } from "@/components/Social";
@@ -54,15 +55,19 @@ export default function Home() {
         aria-labelledby="hero-title"
         className="relative flex min-h-[calc(100svh-84px)] flex-col justify-center overflow-hidden bg-black"
       >
-        <Image
-          src="/hero.jpg"
-          alt="Istruttore di TMT Academy durante un addestramento con il bastone davanti a un reparto di operatori in uniforme"
-          fill
-          priority
-          sizes="100vw"
-          className="avvicina object-cover"
-          style={{ objectPosition: "60% 50%" }}
-        />
+        <div className="absolute inset-0">
+          <Parallasse className="h-full w-full">
+            <Image
+              src="/hero.jpg"
+              alt="Istruttore di TMT Academy durante un addestramento con il bastone davanti a un reparto di operatori in uniforme"
+              fill
+              priority
+              sizes="100vw"
+              className="avvicina object-cover"
+              style={{ objectPosition: "60% 50%" }}
+            />
+          </Parallasse>
+        </div>
         <div aria-hidden="true" className="absolute inset-0 bg-black/60" />
         <CornerL className="left-4 top-4 border-l-2 border-t-2 lg:left-8 lg:top-8" />
         <CornerL className="right-4 top-4 border-r-2 border-t-2 lg:right-8 lg:top-8" />
