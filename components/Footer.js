@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { cacheLife } from "next/cache";
 import Logo from "./Logo";
-import { contatti, federazione, navigazione, social } from "@/lib/contatti";
+import { contatti, federazione, navigazione, social, titolare } from "@/lib/contatti";
 import { SocialIcon, SocialLink, WhatsAppNumero } from "./Social";
 import { ArrowUpRight, MapPin } from "./Icons";
 
@@ -94,7 +94,9 @@ export default async function Footer() {
 
       <div className="border-t border-black">
         <div className="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-6 text-sm lg:flex-row lg:items-center lg:justify-between lg:px-8">
-          <p>© {anno} TMT Academy · Tutti i diritti riservati</p>
+          <p>
+            © {anno} {titolare.denominazione} · P.IVA {titolare.partitaIva} · Tutti i diritti riservati
+          </p>
           <p>
             Sito web realizzato da{" "}
             <a

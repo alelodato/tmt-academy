@@ -1,6 +1,6 @@
 import Link from "next/link";
 import PageHero from "@/components/PageHero";
-import TestoLegale, { DaCompletare } from "@/components/TestoLegale";
+import TestoLegale from "@/components/TestoLegale";
 import { contatti, titolare } from "@/lib/contatti";
 
 export const metadata = {
@@ -14,13 +14,12 @@ export default function Page() {
   return (
     <>
       <PageHero eyebrow="TMT ACADEMY" title="Cookie Policy" />
-      <TestoLegale aggiornamento="23 dicembre 2026">
+      <TestoLegale aggiornamento="28 dicembre 2026">
         <p>
           Questa pagina spiega se e come il sito di TMT Academy utilizza cookie e strumenti simili, ai sensi dell&apos;art.
           122 del Codice privacy e delle Linee guida del Garante per la protezione dei dati personali del 10 giugno 2021.
-          Il titolare del trattamento è{" "}
-          <DaCompletare valore={titolare.denominazione} etichetta="denominazione o ragione sociale" /> (TMT Academy –
-          Tactical Mindset Training Academy), contattabile all&apos;indirizzo{" "}
+          Il titolare del trattamento è {titolare.denominazione} (Tactical Mindset Training Academy), partita IVA{" "}
+          {titolare.partitaIva}, contattabile all&apos;indirizzo{" "}
           <a href={`mailto:${contatti.email}`}>{contatti.email}</a>.
         </p>
 

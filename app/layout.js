@@ -3,7 +3,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import AnimazioniScroll from "@/components/AnimazioniScroll";
 import TornaSu from "@/components/TornaSu";
-import { contatti, siteUrl } from "@/lib/contatti";
+import { contatti, siteUrl, titolare } from "@/lib/contatti";
 import "./globals.css";
 
 const saira = Saira_Condensed({
@@ -48,6 +48,7 @@ const jsonLd = {
   url: siteUrl,
   logo: `${siteUrl}/logo-tmt-academy.png`,
   email: contatti.email,
+  vatID: `IT${titolare.partitaIva}`,
   telephone: "+393518303381",
   address: {
     "@type": "PostalAddress",

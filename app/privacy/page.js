@@ -1,6 +1,6 @@
 import Link from "next/link";
 import PageHero from "@/components/PageHero";
-import TestoLegale, { DaCompletare } from "@/components/TestoLegale";
+import TestoLegale from "@/components/TestoLegale";
 import { contatti, titolare } from "@/lib/contatti";
 
 export const metadata = {
@@ -15,7 +15,7 @@ export default function Page() {
   return (
     <>
       <PageHero eyebrow="TMT ACADEMY" title="Privacy Policy" />
-      <TestoLegale aggiornamento="23 dicembre 2026">
+      <TestoLegale aggiornamento="28 dicembre 2026">
         <p>
           Questa informativa spiega come vengono trattati i dati personali di chi visita questo sito e di chi contatta
           TMT Academy tramite il modulo contatti, l&apos;email o WhatsApp, ai sensi dell&apos;art. 13 del Regolamento
@@ -24,13 +24,8 @@ export default function Page() {
 
         <h2>1. Titolare del trattamento</h2>
         <p>
-          Il titolare del trattamento è{" "}
-          <strong>
-            <DaCompletare valore={titolare.denominazione} etichetta="denominazione o ragione sociale" />
-          </strong>{" "}
-          (TMT Academy – Tactical Mindset Training Academy), con sede legale in{" "}
-          <DaCompletare valore={titolare.indirizzo} etichetta="indirizzo della sede legale, Roma" />, codice fiscale /
-          partita IVA <DaCompletare valore={titolare.codiceFiscale} etichetta="C.F. / P.IVA" />.
+          Il titolare del trattamento è <strong>{titolare.denominazione}</strong> (Tactical Mindset Training Academy),{" "}
+          {contatti.citta}, partita IVA {titolare.partitaIva}.
         </p>
         <p>Per qualsiasi domanda sul trattamento dei dati puoi scrivere a {email}.</p>
 

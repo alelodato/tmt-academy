@@ -14,7 +14,3 @@ export default function TestoLegale({ aggiornamento, children }) {
   );
 }
 
-// Segnala un dato del titolare non ancora fornito
-export function DaCompletare({ valore, etichetta }) {
-  return valore ?? <span className="bg-amber/20 px-1 text-amber">[da completare: {etichetta}]</span>;
-}

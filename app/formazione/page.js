@@ -4,6 +4,7 @@ import Eyebrow from "@/components/Eyebrow";
 import { Chat } from "@/components/Icons";
 import Image from "next/image";
 import Parallasse from "@/components/Parallasse";
+import LibriCollana from "@/components/LibriCollana";
 import TestoEspandibile from "@/components/TestoEspandibile";
 import { contatti } from "@/lib/contatti";
 
@@ -155,6 +156,12 @@ export default function FormazionePage() {
           </section>
         );
       })}
+
+      <section aria-labelledby="libri-title" className="bg-black py-20 text-bone lg:py-28">
+        <div className="mx-auto max-w-7xl px-4 lg:px-8">
+          <LibriCollana titoloId="libri-title" cardClassName="bg-graphite" />
+        </div>
+      </section>
 
       <section aria-labelledby="cta-title" className="bg-militare py-20 text-center text-bone lg:py-28">
         <div data-rivela-gruppo="su" className="mx-auto max-w-3xl px-4">

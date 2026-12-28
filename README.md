@@ -32,7 +32,7 @@ app/                 pagine (App Router)
   docenti/           griglia docenti (dati in lib/docenti.js)
   formazione/        testo di docs/FORMAZIONE.docx
   contatti/          recapiti e form Web3Forms
-  privacy/ cookie/   informative (dati del titolare in lib/contatti.js, oggetto titolare)
+  privacy/ cookie/   informative (titolare e P.IVA in lib/contatti.js, oggetto titolare, usati anche nel footer)
   sitemap.js robots.js
 components/          Navbar, Footer, Button, Eyebrow, SectionHeading, SettoreCard,
                      DocenteCard, Photo, PageHero, PartnerGrid, BannerSocial, Social, ContactForm, Icons…
